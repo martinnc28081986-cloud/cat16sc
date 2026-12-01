@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30/11/2026",
+  "updatedAt": "01/12/2026",
   "zona": "lisfi-zona-campeonato-2026",
   "fuente": "https://lisfi.com.ar/desa/zona/?zona=215",
   "clubes": [
@@ -763,6 +763,12 @@
           "vs": "FIE 25",
           "gf": 4,
           "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "Universitario",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "S.J.Bautista": [
@@ -971,6 +977,12 @@
         {
           "f": 13,
           "vs": "V.S Carlos Bco.",
+          "gf": 2,
+          "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "La Curva",
           "gf": 2,
           "gc": 0
         }
@@ -1195,6 +1207,12 @@
           "vs": "ADAFI",
           "gf": 1,
           "gc": 4
+        },
+        {
+          "f": 14,
+          "vs": "Everton",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "Cap.Chica": [
@@ -1269,6 +1287,12 @@
           "vs": "Hernandez",
           "gf": 1,
           "gc": 2
+        },
+        {
+          "f": 15,
+          "vs": "V.S Carlos Bco.",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "Universitario": [
@@ -1337,6 +1361,12 @@
           "vs": "FIE 25",
           "gf": 0,
           "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "El Carmen",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "ADAFI": [
@@ -1485,6 +1515,12 @@
           "vs": "Cambaceres",
           "gf": 0,
           "gc": 2
+        },
+        {
+          "f": 15,
+          "vs": "Cap.Chica",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "Defensa": [
@@ -1777,6 +1813,12 @@
           "vs": "FIE 25",
           "gf": 4,
           "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "Universitario",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "S.J.Bautista": [
@@ -2283,6 +2325,12 @@
           "vs": "Hernandez",
           "gf": 0,
           "gc": 0
+        },
+        {
+          "f": 15,
+          "vs": "V.S Carlos Bco.",
+          "gf": 1,
+          "gc": 1
         }
       ],
       "Universitario": [
@@ -2351,6 +2399,12 @@
           "vs": "FIE 25",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "El Carmen",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "ADAFI": [
@@ -2499,6 +2553,12 @@
           "vs": "Cambaceres",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "f": 15,
+          "vs": "Cap.Chica",
+          "gf": 1,
+          "gc": 1
         }
       ],
       "Defensa": [
@@ -2791,6 +2851,12 @@
           "vs": "FIE 25",
           "gf": 3,
           "gc": 1
+        },
+        {
+          "f": 14,
+          "vs": "Universitario",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "S.J.Bautista": [
@@ -3001,6 +3067,12 @@
           "vs": "V.S Carlos Bco.",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "f": 14,
+          "vs": "La Curva",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "Hernandez": [
@@ -3223,6 +3295,12 @@
           "vs": "ADAFI",
           "gf": 3,
           "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "Everton",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "Cap.Chica": [
@@ -3297,6 +3375,12 @@
           "vs": "Hernandez",
           "gf": 4,
           "gc": 0
+        },
+        {
+          "f": 15,
+          "vs": "V.S Carlos Bco.",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "Universitario": [
@@ -3365,6 +3449,12 @@
           "vs": "FIE 25",
           "gf": 2,
           "gc": 3
+        },
+        {
+          "f": 14,
+          "vs": "El Carmen",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "ADAFI": [
@@ -3513,6 +3603,12 @@
           "vs": "Cambaceres",
           "gf": 2,
           "gc": 3
+        },
+        {
+          "f": 15,
+          "vs": "Cap.Chica",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "Defensa": [
@@ -3805,6 +3901,12 @@
           "vs": "FIE 25",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "f": 14,
+          "vs": "Universitario",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "S.J.Bautista": [
@@ -4015,6 +4117,12 @@
           "vs": "V.S Carlos Bco.",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "f": 14,
+          "vs": "La Curva",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "Hernandez": [
@@ -4237,6 +4345,12 @@
           "vs": "ADAFI",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "f": 14,
+          "vs": "Everton",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "Cap.Chica": [
@@ -4311,6 +4425,12 @@
           "vs": "Hernandez",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "f": 15,
+          "vs": "V.S Carlos Bco.",
+          "gf": 3,
+          "gc": 2
         }
       ],
       "Universitario": [
@@ -4379,6 +4499,12 @@
           "vs": "FIE 25",
           "gf": 2,
           "gc": 3
+        },
+        {
+          "f": 14,
+          "vs": "El Carmen",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "ADAFI": [
@@ -4526,6 +4652,12 @@
           "f": 14,
           "vs": "Cambaceres",
           "gf": 1,
+          "gc": 3
+        },
+        {
+          "f": 15,
+          "vs": "Cap.Chica",
+          "gf": 2,
           "gc": 3
         }
       ],
@@ -4819,6 +4951,12 @@
           "vs": "FIE 25",
           "gf": 1,
           "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "Universitario",
+          "gf": 1,
+          "gc": 4
         }
       ],
       "S.J.Bautista": [
@@ -5029,6 +5167,12 @@
           "vs": "V.S Carlos Bco.",
           "gf": 0,
           "gc": 2
+        },
+        {
+          "f": 14,
+          "vs": "La Curva",
+          "gf": 3,
+          "gc": 1
         }
       ],
       "Hernandez": [
@@ -5251,6 +5395,12 @@
           "vs": "ADAFI",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "Everton",
+          "gf": 1,
+          "gc": 3
         }
       ],
       "Cap.Chica": [
@@ -5325,6 +5475,12 @@
           "vs": "Hernandez",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "f": 15,
+          "vs": "V.S Carlos Bco.",
+          "gf": 1,
+          "gc": 3
         }
       ],
       "Universitario": [
@@ -5393,6 +5549,12 @@
           "vs": "FIE 25",
           "gf": 0,
           "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "El Carmen",
+          "gf": 4,
+          "gc": 1
         }
       ],
       "ADAFI": [
@@ -5540,6 +5702,12 @@
           "f": 14,
           "vs": "Cambaceres",
           "gf": 2,
+          "gc": 1
+        },
+        {
+          "f": 15,
+          "vs": "Cap.Chica",
+          "gf": 3,
           "gc": 1
         }
       ],
@@ -5833,6 +6001,12 @@
           "vs": "FIE 25",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "Universitario",
+          "gf": 6,
+          "gc": 1
         }
       ],
       "S.J.Bautista": [
@@ -6036,6 +6210,12 @@
           "f": 13,
           "vs": "V.S Carlos Bco.",
           "gf": 4,
+          "gc": 1
+        },
+        {
+          "f": 14,
+          "vs": "La Curva",
+          "gf": 2,
           "gc": 1
         }
       ],
@@ -6259,6 +6439,12 @@
           "vs": "ADAFI",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "f": 14,
+          "vs": "Everton",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "Cap.Chica": [
@@ -6333,6 +6519,12 @@
           "vs": "Hernandez",
           "gf": 0,
           "gc": 2
+        },
+        {
+          "f": 15,
+          "vs": "V.S Carlos Bco.",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "Universitario": [
@@ -6395,6 +6587,12 @@
           "vs": "La Curva",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "f": 14,
+          "vs": "El Carmen",
+          "gf": 1,
+          "gc": 6
         }
       ],
       "ADAFI": [
@@ -6543,6 +6741,12 @@
           "vs": "Cambaceres",
           "gf": 1,
           "gc": 3
+        },
+        {
+          "f": 15,
+          "vs": "Cap.Chica",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "Defensa": [
@@ -6835,6 +7039,12 @@
           "vs": "FIE 25",
           "gf": 1,
           "gc": 3
+        },
+        {
+          "f": 14,
+          "vs": "Universitario",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "S.J.Bautista": [
@@ -7044,6 +7254,12 @@
           "f": 13,
           "vs": "V.S Carlos Bco.",
           "gf": 2,
+          "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "La Curva",
+          "gf": 1,
           "gc": 0
         }
       ],
@@ -7267,6 +7483,12 @@
           "vs": "ADAFI",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "f": 14,
+          "vs": "Everton",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "Cap.Chica": [
@@ -7407,6 +7629,12 @@
         {
           "f": 12,
           "vs": "FIE 25",
+          "gf": 0,
+          "gc": 2
+        },
+        {
+          "f": 14,
+          "vs": "El Carmen",
           "gf": 0,
           "gc": 2
         }
@@ -7849,6 +8077,12 @@
           "vs": "FIE 25",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "f": 14,
+          "vs": "Universitario",
+          "gf": 3,
+          "gc": 1
         }
       ],
       "S.J.Bautista": [
@@ -8058,6 +8292,12 @@
           "f": 13,
           "vs": "V.S Carlos Bco.",
           "gf": 8,
+          "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "La Curva",
+          "gf": 2,
           "gc": 0
         }
       ],
@@ -8281,6 +8521,12 @@
           "vs": "ADAFI",
           "gf": 2,
           "gc": 3
+        },
+        {
+          "f": 14,
+          "vs": "Everton",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "Cap.Chica": [
@@ -8355,6 +8601,12 @@
           "vs": "Hernandez",
           "gf": 0,
           "gc": 2
+        },
+        {
+          "f": 15,
+          "vs": "V.S Carlos Bco.",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "Universitario": [
@@ -8423,6 +8675,12 @@
           "vs": "FIE 25",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "f": 14,
+          "vs": "El Carmen",
+          "gf": 1,
+          "gc": 3
         }
       ],
       "ADAFI": [
@@ -8571,6 +8829,12 @@
           "vs": "Cambaceres",
           "gf": 1,
           "gc": 3
+        },
+        {
+          "f": 15,
+          "vs": "Cap.Chica",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "Defensa": [
@@ -8884,6 +9148,13 @@
           "cond": "L",
           "gf": 4,
           "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "Universitario",
+          "cond": "V",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "S.J.Bautista": [
@@ -9140,6 +9411,13 @@
           "fecha": 13,
           "rival": "V.S Carlos Bco.",
           "cond": "L",
+          "gf": 2,
+          "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "La Curva",
+          "cond": "V",
           "gf": 2,
           "gc": 0
         }
@@ -9421,6 +9699,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 4
+        },
+        {
+          "fecha": 14,
+          "rival": "Everton",
+          "cond": "L",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "Cap.Chica": [
@@ -9513,6 +9798,13 @@
           "rival": "Hernandez",
           "cond": "V",
           "gf": 1,
+          "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "V.S Carlos Bco.",
+          "cond": "L",
+          "gf": 0,
           "gc": 2
         }
       ],
@@ -9779,6 +10071,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "El Carmen",
+          "cond": "L",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "ADAFI": [
@@ -9958,6 +10257,13 @@
           "cond": "L",
           "gf": 0,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "Cap.Chica",
+          "cond": "V",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "Defensa": [
@@ -10232,6 +10538,13 @@
           "cond": "L",
           "gf": 4,
           "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "Universitario",
+          "cond": "V",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "S.J.Bautista": [
@@ -10862,6 +11175,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "V.S Carlos Bco.",
+          "cond": "L",
+          "gf": 1,
+          "gc": 1
         }
       ],
       "Sagr. Corazón": [
@@ -11127,6 +11447,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "El Carmen",
+          "cond": "L",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "ADAFI": [
@@ -11306,6 +11633,13 @@
           "cond": "L",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "Cap.Chica",
+          "cond": "V",
+          "gf": 1,
+          "gc": 1
         }
       ],
       "Defensa": [
@@ -11580,6 +11914,13 @@
           "cond": "L",
           "gf": 3,
           "gc": 1
+        },
+        {
+          "fecha": 14,
+          "rival": "Universitario",
+          "cond": "V",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "S.J.Bautista": [
@@ -11838,6 +12179,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 14,
+          "rival": "La Curva",
+          "cond": "V",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "Hernandez": [
@@ -12117,6 +12465,13 @@
           "cond": "V",
           "gf": 3,
           "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "Everton",
+          "cond": "L",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "Cap.Chica": [
@@ -12210,6 +12565,13 @@
           "cond": "V",
           "gf": 4,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "V.S Carlos Bco.",
+          "cond": "L",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "Sagr. Corazón": [
@@ -12475,6 +12837,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 3
+        },
+        {
+          "fecha": 14,
+          "rival": "El Carmen",
+          "cond": "L",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "ADAFI": [
@@ -12654,6 +13023,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "Cap.Chica",
+          "cond": "V",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "Defensa": [
@@ -12928,6 +13304,13 @@
           "cond": "L",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "fecha": 14,
+          "rival": "Universitario",
+          "cond": "V",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "S.J.Bautista": [
@@ -13186,6 +13569,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 14,
+          "rival": "La Curva",
+          "cond": "V",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "Hernandez": [
@@ -13465,6 +13855,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 14,
+          "rival": "Everton",
+          "cond": "L",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "Cap.Chica": [
@@ -13558,6 +13955,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "V.S Carlos Bco.",
+          "cond": "L",
+          "gf": 3,
+          "gc": 2
         }
       ],
       "Sagr. Corazón": [
@@ -13823,6 +14227,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 3
+        },
+        {
+          "fecha": 14,
+          "rival": "El Carmen",
+          "cond": "L",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "ADAFI": [
@@ -14001,6 +14412,13 @@
           "rival": "Cambaceres",
           "cond": "L",
           "gf": 1,
+          "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "Cap.Chica",
+          "cond": "V",
+          "gf": 2,
           "gc": 3
         }
       ],
@@ -14276,6 +14694,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "Universitario",
+          "cond": "V",
+          "gf": 1,
+          "gc": 4
         }
       ],
       "S.J.Bautista": [
@@ -14534,6 +14959,13 @@
           "cond": "L",
           "gf": 0,
           "gc": 2
+        },
+        {
+          "fecha": 14,
+          "rival": "La Curva",
+          "cond": "V",
+          "gf": 3,
+          "gc": 1
         }
       ],
       "Hernandez": [
@@ -14813,6 +15245,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "Everton",
+          "cond": "L",
+          "gf": 1,
+          "gc": 3
         }
       ],
       "Cap.Chica": [
@@ -14905,6 +15344,13 @@
           "rival": "Hernandez",
           "cond": "V",
           "gf": 0,
+          "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "V.S Carlos Bco.",
+          "cond": "L",
+          "gf": 1,
           "gc": 3
         }
       ],
@@ -15171,6 +15617,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "El Carmen",
+          "cond": "L",
+          "gf": 4,
+          "gc": 1
         }
       ],
       "ADAFI": [
@@ -15349,6 +15802,13 @@
           "rival": "Cambaceres",
           "cond": "L",
           "gf": 2,
+          "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "Cap.Chica",
+          "cond": "V",
+          "gf": 3,
           "gc": 1
         }
       ],
@@ -15624,6 +16084,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "Universitario",
+          "cond": "V",
+          "gf": 6,
+          "gc": 1
         }
       ],
       "S.J.Bautista": [
@@ -15874,6 +16341,13 @@
           "rival": "V.S Carlos Bco.",
           "cond": "L",
           "gf": 4,
+          "gc": 1
+        },
+        {
+          "fecha": 14,
+          "rival": "La Curva",
+          "cond": "V",
+          "gf": 2,
           "gc": 1
         }
       ],
@@ -16154,6 +16628,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 14,
+          "rival": "Everton",
+          "cond": "L",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "Cap.Chica": [
@@ -16245,6 +16726,13 @@
           "fecha": 14,
           "rival": "Hernandez",
           "cond": "V",
+          "gf": 0,
+          "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "V.S Carlos Bco.",
+          "cond": "L",
           "gf": 0,
           "gc": 2
         }
@@ -16505,6 +16993,13 @@
           "cond": "L",
           "gf": 3,
           "gc": 5
+        },
+        {
+          "fecha": 14,
+          "rival": "El Carmen",
+          "cond": "L",
+          "gf": 1,
+          "gc": 6
         }
       ],
       "ADAFI": [
@@ -16684,6 +17179,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "Cap.Chica",
+          "cond": "V",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "Defensa": [
@@ -16958,6 +17460,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 3
+        },
+        {
+          "fecha": 14,
+          "rival": "Universitario",
+          "cond": "V",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "S.J.Bautista": [
@@ -17215,6 +17724,13 @@
           "rival": "V.S Carlos Bco.",
           "cond": "L",
           "gf": 2,
+          "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "La Curva",
+          "cond": "V",
+          "gf": 1,
           "gc": 0
         }
       ],
@@ -17495,6 +18011,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 14,
+          "rival": "Everton",
+          "cond": "L",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "Cap.Chica": [
@@ -17844,6 +18367,13 @@
           "fecha": 12,
           "rival": "FIE 25",
           "cond": "V",
+          "gf": 0,
+          "gc": 2
+        },
+        {
+          "fecha": 14,
+          "rival": "El Carmen",
+          "cond": "L",
           "gf": 0,
           "gc": 2
         }
@@ -18292,6 +18822,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 14,
+          "rival": "Universitario",
+          "cond": "V",
+          "gf": 3,
+          "gc": 1
         }
       ],
       "S.J.Bautista": [
@@ -18549,6 +19086,13 @@
           "rival": "V.S Carlos Bco.",
           "cond": "L",
           "gf": 8,
+          "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "La Curva",
+          "cond": "V",
+          "gf": 2,
           "gc": 0
         }
       ],
@@ -18829,6 +19373,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 3
+        },
+        {
+          "fecha": 14,
+          "rival": "Everton",
+          "cond": "L",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "Cap.Chica": [
@@ -18922,6 +19473,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "V.S Carlos Bco.",
+          "cond": "L",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "Sagr. Corazón": [
@@ -19187,6 +19745,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 14,
+          "rival": "El Carmen",
+          "cond": "L",
+          "gf": 1,
+          "gc": 3
         }
       ],
       "ADAFI": [
@@ -19366,6 +19931,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "Cap.Chica",
+          "cond": "V",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "Defensa": [
@@ -19553,13 +20125,13 @@
     "13": [
       {
         "eq": "El Carmen",
-        "pj": 13,
-        "pg": 9,
+        "pj": 14,
+        "pg": 10,
         "pe": 3,
         "pp": 1,
-        "gf": 22,
-        "gc": 7,
-        "pts": 21
+        "gf": 24,
+        "gc": 8,
+        "pts": 23
       },
       {
         "eq": "ADAFI",
@@ -19573,13 +20145,23 @@
       },
       {
         "eq": "V.S Carlos Bco.",
-        "pj": 13,
-        "pg": 7,
+        "pj": 14,
+        "pg": 8,
         "pe": 1,
         "pp": 5,
-        "gf": 23,
+        "gf": 25,
         "gc": 16,
-        "pts": 15
+        "pts": 17
+      },
+      {
+        "eq": "Everton",
+        "pj": 13,
+        "pg": 7,
+        "pe": 2,
+        "pp": 4,
+        "gf": 13,
+        "gc": 8,
+        "pts": 16
       },
       {
         "eq": "Cambaceres",
@@ -19592,23 +20174,13 @@
         "pts": 14
       },
       {
-        "eq": "Everton",
-        "pj": 12,
-        "pg": 6,
-        "pe": 2,
-        "pp": 4,
-        "gf": 11,
-        "gc": 8,
-        "pts": 14
-      },
-      {
         "eq": "La Curva",
-        "pj": 12,
+        "pj": 13,
         "pg": 5,
         "pe": 3,
-        "pp": 4,
+        "pp": 5,
         "gf": 16,
-        "gc": 9,
+        "gc": 11,
         "pts": 13
       },
       {
@@ -19663,22 +20235,22 @@
       },
       {
         "eq": "Cap.Chica",
+        "pj": 14,
+        "pg": 2,
+        "pe": 5,
+        "pp": 7,
+        "gf": 10,
+        "gc": 15,
+        "pts": 9
+      },
+      {
+        "eq": "Universitario",
         "pj": 13,
         "pg": 2,
         "pe": 5,
         "pp": 6,
         "gf": 10,
-        "gc": 13,
-        "pts": 9
-      },
-      {
-        "eq": "Universitario",
-        "pj": 12,
-        "pg": 2,
-        "pe": 5,
-        "pp": 5,
-        "gf": 9,
-        "gc": 21,
+        "gc": 23,
         "pts": 9
       },
       {
@@ -19704,6 +20276,16 @@
     ],
     "14": [
       {
+        "eq": "El Carmen",
+        "pj": 14,
+        "pg": 8,
+        "pe": 4,
+        "pp": 2,
+        "gf": 30,
+        "gc": 18,
+        "pts": 20
+      },
+      {
         "eq": "Talleres B.",
         "pj": 13,
         "pg": 8,
@@ -19712,16 +20294,6 @@
         "gf": 21,
         "gc": 9,
         "pts": 19
-      },
-      {
-        "eq": "El Carmen",
-        "pj": 13,
-        "pg": 7,
-        "pe": 4,
-        "pp": 2,
-        "gf": 28,
-        "gc": 17,
-        "pts": 18
       },
       {
         "eq": "Cambaceres",
@@ -19755,12 +20327,12 @@
       },
       {
         "eq": "Universitario",
-        "pj": 12,
+        "pj": 13,
         "pg": 6,
         "pe": 3,
-        "pp": 3,
-        "gf": 17,
-        "gc": 10,
+        "pp": 4,
+        "gf": 18,
+        "gc": 12,
         "pts": 15
       },
       {
@@ -19805,13 +20377,13 @@
       },
       {
         "eq": "Cap.Chica",
-        "pj": 13,
+        "pj": 14,
         "pg": 2,
-        "pe": 5,
+        "pe": 6,
         "pp": 6,
-        "gf": 7,
-        "gc": 13,
-        "pts": 9
+        "gf": 8,
+        "gc": 14,
+        "pts": 10
       },
       {
         "eq": "Sagr. Corazón",
@@ -19845,16 +20417,26 @@
       },
       {
         "eq": "V.S Carlos Bco.",
-        "pj": 13,
+        "pj": 14,
         "pg": 1,
-        "pe": 2,
+        "pe": 3,
         "pp": 10,
-        "gf": 15,
-        "gc": 30,
-        "pts": 4
+        "gf": 16,
+        "gc": 31,
+        "pts": 5
       }
     ],
     "15": [
+      {
+        "eq": "El Carmen",
+        "pj": 14,
+        "pg": 9,
+        "pe": 4,
+        "pp": 1,
+        "gf": 26,
+        "gc": 17,
+        "pts": 22
+      },
       {
         "eq": "FIE 25",
         "pj": 12,
@@ -19866,14 +20448,14 @@
         "pts": 20
       },
       {
-        "eq": "El Carmen",
+        "eq": "La Curva",
         "pj": 13,
-        "pg": 8,
-        "pe": 4,
+        "pg": 7,
+        "pe": 5,
         "pp": 1,
-        "gf": 25,
-        "gc": 17,
-        "pts": 20
+        "gf": 30,
+        "gc": 8,
+        "pts": 19
       },
       {
         "eq": "Cambaceres",
@@ -19886,24 +20468,14 @@
         "pts": 19
       },
       {
-        "eq": "La Curva",
-        "pj": 12,
-        "pg": 6,
-        "pe": 5,
-        "pp": 1,
-        "gf": 29,
-        "gc": 8,
-        "pts": 17
-      },
-      {
         "eq": "Cap.Chica",
-        "pj": 13,
-        "pg": 7,
+        "pj": 14,
+        "pg": 8,
         "pe": 3,
         "pp": 3,
-        "gf": 29,
-        "gc": 18,
-        "pts": 17
+        "gf": 31,
+        "gc": 19,
+        "pts": 19
       },
       {
         "eq": "Sagr. Corazón",
@@ -19917,12 +20489,12 @@
       },
       {
         "eq": "Universitario",
-        "pj": 12,
+        "pj": 13,
         "pg": 6,
         "pe": 2,
-        "pp": 4,
+        "pp": 5,
         "gf": 28,
-        "gc": 21,
+        "gc": 22,
         "pts": 14
       },
       {
@@ -19946,16 +20518,6 @@
         "pts": 11
       },
       {
-        "eq": "V.S Carlos Bco.",
-        "pj": 13,
-        "pg": 1,
-        "pe": 5,
-        "pp": 7,
-        "gf": 13,
-        "gc": 22,
-        "pts": 7
-      },
-      {
         "eq": "S.J.Bautista",
         "pj": 12,
         "pg": 2,
@@ -19966,13 +20528,23 @@
         "pts": 7
       },
       {
+        "eq": "V.S Carlos Bco.",
+        "pj": 14,
+        "pg": 1,
+        "pe": 5,
+        "pp": 8,
+        "gf": 14,
+        "gc": 24,
+        "pts": 7
+      },
+      {
         "eq": "Everton",
-        "pj": 12,
+        "pj": 13,
         "pg": 3,
         "pe": 1,
-        "pp": 8,
+        "pp": 9,
         "gf": 13,
-        "gc": 26,
+        "gc": 27,
         "pts": 7
       },
       {
@@ -20019,13 +20591,13 @@
       },
       {
         "eq": "Cap.Chica",
-        "pj": 13,
-        "pg": 9,
+        "pj": 14,
+        "pg": 10,
         "pe": 2,
         "pp": 2,
-        "gf": 32,
-        "gc": 11,
-        "pts": 20
+        "gf": 35,
+        "gc": 13,
+        "pts": 22
       },
       {
         "eq": "Cambaceres",
@@ -20058,6 +20630,16 @@
         "pts": 16
       },
       {
+        "eq": "El Carmen",
+        "pj": 14,
+        "pg": 6,
+        "pe": 4,
+        "pp": 4,
+        "gf": 23,
+        "gc": 29,
+        "pts": 16
+      },
+      {
         "eq": "FIE 25",
         "pj": 12,
         "pg": 7,
@@ -20069,42 +20651,32 @@
       },
       {
         "eq": "Universitario",
-        "pj": 12,
+        "pj": 13,
         "pg": 6,
         "pe": 2,
-        "pp": 4,
+        "pp": 5,
         "gf": 17,
-        "gc": 10,
-        "pts": 14
-      },
-      {
-        "eq": "El Carmen",
-        "pj": 13,
-        "pg": 5,
-        "pe": 4,
-        "pp": 4,
-        "gf": 22,
-        "gc": 29,
+        "gc": 11,
         "pts": 14
       },
       {
         "eq": "Everton",
-        "pj": 12,
-        "pg": 4,
+        "pj": 13,
+        "pg": 5,
         "pe": 3,
         "pp": 5,
-        "gf": 13,
+        "gf": 14,
         "gc": 15,
-        "pts": 11
+        "pts": 13
       },
       {
         "eq": "V.S Carlos Bco.",
-        "pj": 13,
+        "pj": 14,
         "pg": 3,
         "pe": 4,
-        "pp": 6,
-        "gf": 14,
-        "gc": 22,
+        "pp": 7,
+        "gf": 16,
+        "gc": 25,
         "pts": 10
       },
       {
@@ -20149,25 +20721,35 @@
       },
       {
         "eq": "La Curva",
-        "pj": 12,
+        "pj": 13,
         "pg": 0,
         "pe": 2,
-        "pp": 10,
+        "pp": 11,
         "gf": 6,
-        "gc": 36,
+        "gc": 37,
         "pts": 2
       }
     ],
     "17": [
       {
         "eq": "V.S Carlos Bco.",
-        "pj": 13,
-        "pg": 10,
+        "pj": 14,
+        "pg": 11,
         "pe": 1,
         "pp": 2,
-        "gf": 30,
-        "gc": 8,
-        "pts": 21
+        "gf": 33,
+        "gc": 9,
+        "pts": 23
+      },
+      {
+        "eq": "Everton",
+        "pj": 13,
+        "pg": 9,
+        "pe": 2,
+        "pp": 2,
+        "gf": 37,
+        "gc": 14,
+        "pts": 20
       },
       {
         "eq": "S.J.Bautista",
@@ -20190,14 +20772,14 @@
         "pts": 19
       },
       {
-        "eq": "Everton",
-        "pj": 12,
-        "pg": 8,
-        "pe": 2,
-        "pp": 2,
-        "gf": 34,
-        "gc": 13,
-        "pts": 18
+        "eq": "Universitario",
+        "pj": 13,
+        "pg": 7,
+        "pe": 3,
+        "pp": 3,
+        "gf": 31,
+        "gc": 18,
+        "pts": 17
       },
       {
         "eq": "Talleres B.",
@@ -20206,16 +20788,6 @@
         "pe": 1,
         "pp": 5,
         "gf": 28,
-        "gc": 17,
-        "pts": 15
-      },
-      {
-        "eq": "Universitario",
-        "pj": 12,
-        "pg": 6,
-        "pe": 3,
-        "pp": 3,
-        "gf": 27,
         "gc": 17,
         "pts": 15
       },
@@ -20231,12 +20803,12 @@
       },
       {
         "eq": "La Curva",
-        "pj": 12,
+        "pj": 13,
         "pg": 5,
         "pe": 2,
-        "pp": 5,
-        "gf": 23,
-        "gc": 18,
+        "pp": 6,
+        "gf": 24,
+        "gc": 21,
         "pts": 12
       },
       {
@@ -20261,12 +20833,12 @@
       },
       {
         "eq": "Cap.Chica",
-        "pj": 13,
+        "pj": 14,
         "pg": 4,
         "pe": 2,
-        "pp": 7,
-        "gf": 20,
-        "gc": 27,
+        "pp": 8,
+        "gf": 21,
+        "gc": 30,
         "pts": 10
       },
       {
@@ -20281,12 +20853,12 @@
       },
       {
         "eq": "El Carmen",
-        "pj": 13,
+        "pj": 14,
         "pg": 3,
         "pe": 3,
-        "pp": 7,
-        "gf": 11,
-        "gc": 27,
+        "pp": 8,
+        "gf": 12,
+        "gc": 31,
         "pts": 9
       },
       {
@@ -20323,13 +20895,23 @@
       },
       {
         "eq": "Everton",
-        "pj": 12,
-        "pg": 10,
+        "pj": 13,
+        "pg": 11,
         "pe": 2,
         "pp": 0,
-        "gf": 37,
-        "gc": 11,
-        "pts": 22
+        "gf": 39,
+        "gc": 12,
+        "pts": 24
+      },
+      {
+        "eq": "El Carmen",
+        "pj": 14,
+        "pg": 8,
+        "pe": 4,
+        "pp": 2,
+        "gf": 34,
+        "gc": 18,
+        "pts": 20
       },
       {
         "eq": "ADAFI",
@@ -20338,16 +20920,6 @@
         "pe": 2,
         "pp": 2,
         "gf": 37,
-        "gc": 17,
-        "pts": 18
-      },
-      {
-        "eq": "El Carmen",
-        "pj": 13,
-        "pg": 7,
-        "pe": 4,
-        "pp": 2,
-        "gf": 28,
         "gc": 17,
         "pts": 18
       },
@@ -20383,12 +20955,12 @@
       },
       {
         "eq": "La Curva",
-        "pj": 12,
+        "pj": 13,
         "pg": 5,
         "pe": 3,
-        "pp": 4,
-        "gf": 23,
-        "gc": 18,
+        "pp": 5,
+        "gf": 24,
+        "gc": 20,
         "pts": 13
       },
       {
@@ -20402,6 +20974,16 @@
         "pts": 12
       },
       {
+        "eq": "V.S Carlos Bco.",
+        "pj": 14,
+        "pg": 4,
+        "pe": 3,
+        "pp": 7,
+        "gf": 21,
+        "gc": 34,
+        "pts": 11
+      },
+      {
         "eq": "FIE 25",
         "pj": 11,
         "pg": 3,
@@ -20410,16 +20992,6 @@
         "gf": 18,
         "gc": 22,
         "pts": 10
-      },
-      {
-        "eq": "V.S Carlos Bco.",
-        "pj": 13,
-        "pg": 3,
-        "pe": 3,
-        "pp": 7,
-        "gf": 19,
-        "gc": 34,
-        "pts": 9
       },
       {
         "eq": "Defensa",
@@ -20443,22 +21015,22 @@
       },
       {
         "eq": "Universitario",
-        "pj": 11,
+        "pj": 12,
         "pg": 1,
         "pe": 0,
-        "pp": 10,
-        "gf": 15,
-        "gc": 57,
+        "pp": 11,
+        "gf": 16,
+        "gc": 63,
         "pts": 2
       },
       {
         "eq": "Cap.Chica",
-        "pj": 13,
+        "pj": 14,
         "pg": 0,
         "pe": 0,
-        "pp": 13,
+        "pp": 14,
         "gf": 1,
-        "gc": 36,
+        "gc": 38,
         "pts": 0
       }
     ],
@@ -20495,23 +21067,33 @@
       },
       {
         "eq": "Everton",
-        "pj": 12,
-        "pg": 8,
+        "pj": 13,
+        "pg": 9,
         "pe": 1,
         "pp": 3,
-        "gf": 23,
+        "gf": 24,
         "gc": 10,
-        "pts": 17
+        "pts": 19
       },
       {
         "eq": "La Curva",
-        "pj": 12,
+        "pj": 13,
         "pg": 6,
         "pe": 5,
-        "pp": 1,
+        "pp": 2,
         "gf": 17,
-        "gc": 7,
+        "gc": 8,
         "pts": 17
+      },
+      {
+        "eq": "El Carmen",
+        "pj": 14,
+        "pg": 6,
+        "pe": 4,
+        "pp": 4,
+        "gf": 33,
+        "gc": 20,
+        "pts": 16
       },
       {
         "eq": "ADAFI",
@@ -20532,16 +21114,6 @@
         "gf": 15,
         "gc": 8,
         "pts": 15
-      },
-      {
-        "eq": "El Carmen",
-        "pj": 13,
-        "pg": 5,
-        "pe": 4,
-        "pp": 4,
-        "gf": 31,
-        "gc": 20,
-        "pts": 14
       },
       {
         "eq": "Talleres B.",
@@ -20575,12 +21147,12 @@
       },
       {
         "eq": "Universitario",
-        "pj": 12,
+        "pj": 13,
         "pg": 3,
         "pe": 1,
-        "pp": 8,
+        "pp": 9,
         "gf": 9,
-        "gc": 16,
+        "gc": 18,
         "pts": 7
       },
       {
@@ -20627,13 +21199,13 @@
       },
       {
         "eq": "Everton",
-        "pj": 12,
-        "pg": 8,
+        "pj": 13,
+        "pg": 9,
         "pe": 3,
         "pp": 1,
-        "gf": 29,
+        "gf": 31,
         "gc": 2,
-        "pts": 19
+        "pts": 21
       },
       {
         "eq": "FIE 25",
@@ -20666,6 +21238,16 @@
         "pts": 16
       },
       {
+        "eq": "El Carmen",
+        "pj": 14,
+        "pg": 7,
+        "pe": 2,
+        "pp": 5,
+        "gf": 26,
+        "gc": 15,
+        "pts": 16
+      },
+      {
         "eq": "Talleres B.",
         "pj": 13,
         "pg": 6,
@@ -20686,23 +21268,13 @@
         "pts": 14
       },
       {
-        "eq": "El Carmen",
+        "eq": "Universitario",
         "pj": 13,
         "pg": 6,
         "pe": 2,
         "pp": 5,
-        "gf": 23,
-        "gc": 14,
-        "pts": 14
-      },
-      {
-        "eq": "Universitario",
-        "pj": 12,
-        "pg": 6,
-        "pe": 2,
-        "pp": 4,
-        "gf": 20,
-        "gc": 17,
+        "gf": 21,
+        "gc": 20,
         "pts": 14
       },
       {
@@ -20727,22 +21299,22 @@
       },
       {
         "eq": "La Curva",
-        "pj": 12,
+        "pj": 13,
         "pg": 3,
         "pe": 0,
-        "pp": 9,
+        "pp": 10,
         "gf": 9,
-        "gc": 28,
+        "gc": 30,
         "pts": 6
       },
       {
         "eq": "V.S Carlos Bco.",
-        "pj": 13,
+        "pj": 14,
         "pg": 2,
         "pe": 1,
-        "pp": 10,
+        "pp": 11,
         "gf": 6,
-        "gc": 56,
+        "gc": 58,
         "pts": 5
       },
       {
@@ -20757,26 +21329,26 @@
       },
       {
         "eq": "Cap.Chica",
-        "pj": 13,
-        "pg": 0,
+        "pj": 14,
+        "pg": 1,
         "pe": 0,
         "pp": 13,
-        "gf": 0,
+        "gf": 2,
         "gc": 29,
-        "pts": 0
+        "pts": 2
       }
     ]
   },
   "general": [
     {
       "eq": "El Carmen",
-      "pj": 78,
-      "pg": 39,
+      "pj": 84,
+      "pg": 44,
       "pe": 22,
-      "pp": 17,
-      "gf": 136,
-      "gc": 114,
-      "pts": 100
+      "pp": 18,
+      "gf": 149,
+      "gc": 121,
+      "pts": 110
     },
     {
       "eq": "Cambaceres",
@@ -20799,6 +21371,16 @@
       "pts": 92
     },
     {
+      "eq": "Everton",
+      "pj": 77,
+      "pg": 40,
+      "pe": 11,
+      "pp": 26,
+      "gf": 128,
+      "gc": 92,
+      "pts": 91
+    },
+    {
       "eq": "Hernandez",
       "pj": 78,
       "pg": 33,
@@ -20807,16 +21389,6 @@
       "gf": 137,
       "gc": 116,
       "pts": 86
-    },
-    {
-      "eq": "Everton",
-      "pj": 72,
-      "pg": 36,
-      "pe": 11,
-      "pp": 25,
-      "gf": 120,
-      "gc": 89,
-      "pts": 83
     },
     {
       "eq": "Estud. LH",
@@ -20830,13 +21402,13 @@
     },
     {
       "eq": "La Curva",
-      "pj": 72,
-      "pg": 27,
+      "pj": 77,
+      "pg": 28,
       "pe": 19,
-      "pp": 26,
-      "gf": 120,
-      "gc": 99,
-      "pts": 73
+      "pp": 30,
+      "gf": 123,
+      "gc": 107,
+      "pts": 75
     },
     {
       "eq": "S.J.Bautista",
@@ -20846,6 +21418,16 @@
       "pp": 27,
       "gf": 103,
       "gc": 99,
+      "pts": 73
+    },
+    {
+      "eq": "V.S Carlos Bco.",
+      "pj": 84,
+      "pg": 28,
+      "pe": 17,
+      "pp": 39,
+      "gf": 125,
+      "gc": 139,
       "pts": 73
     },
     {
@@ -20860,13 +21442,23 @@
     },
     {
       "eq": "Universitario",
-      "pj": 71,
-      "pg": 27,
+      "pj": 77,
+      "pg": 28,
       "pe": 15,
-      "pp": 29,
-      "gf": 113,
-      "gc": 136,
-      "pts": 69
+      "pp": 34,
+      "gf": 120,
+      "gc": 149,
+      "pts": 71
+    },
+    {
+      "eq": "Cap.Chica",
+      "pj": 84,
+      "pg": 26,
+      "pe": 18,
+      "pp": 40,
+      "gf": 106,
+      "gc": 129,
+      "pts": 70
     },
     {
       "eq": "FIE 25",
@@ -20877,26 +21469,6 @@
       "gf": 96,
       "gc": 101,
       "pts": 66
-    },
-    {
-      "eq": "V.S Carlos Bco.",
-      "pj": 78,
-      "pg": 25,
-      "pe": 16,
-      "pp": 37,
-      "gf": 114,
-      "gc": 132,
-      "pts": 66
-    },
-    {
-      "eq": "Cap.Chica",
-      "pj": 78,
-      "pg": 24,
-      "pe": 17,
-      "pp": 37,
-      "gf": 99,
-      "gc": 118,
-      "pts": 65
     },
     {
       "eq": "ADAFI",
