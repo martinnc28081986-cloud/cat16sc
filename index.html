@@ -13,9 +13,12 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="manifest" id="pwa-manifest">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Orbitron:wght@800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=DM+Sans:wght@300;400;500;600&family=Orbitron:wght@800&display=swap" rel="stylesheet">
 <style>
   :root {
+    /* Letra de títulos y números: Saira Condensed (familia del logo, angosta y con números claros).
+       El nombre MI PLANTEL va en Orbitron, la letra del logo. El texto corrido sigue en DM Sans. */
+    --font-display:'Saira Condensed','Bebas Neue',sans-serif;
     /* ── ACENTO ── se sobreescribe por club desde clubs/{club}/config/color ── */
     --accent:#4aa8e0;
 
@@ -78,7 +81,7 @@
   header { background:var(--surface); border-bottom:1px solid var(--border); padding:var(--sp-5) var(--sp-6); display:flex; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:100; }
   .logo-wrap { display:flex; align-items:center; gap:var(--sp-5); }
   .logo-mark { width:3px; align-self:stretch; min-height:34px; background:var(--accent); border-radius:var(--r-full); flex:none; }
-  .logo { font-family:'Orbitron','Bebas Neue',sans-serif; font-size:var(--f-lg); letter-spacing:2px; color:var(--text); font-weight:800; line-height:1.15; }
+  .logo { font-family:'Orbitron','Saira Condensed',sans-serif; font-size:var(--f-lg); letter-spacing:2px; color:var(--text); font-weight:800; line-height:1.15; }
   .logo .logo-mi { color:#3ad7ff; }
   /* Símbolo de MI PLANTEL (cancha). Colores fijos de la marca: no siguen el color del club */
   .logo-sym { height:34px; width:auto; flex:none; display:block; }
@@ -140,7 +143,7 @@
   .pt-chip.pm { color:var(--text); }             /* sigue el medio círculo de siempre, más grande */
   .pt-chip.pn { color:var(--punto-vacio); }
   .pt-chip.pf { border-radius:var(--r-sm); color:var(--bg); }
-  .cit-tot { font-family:'Bebas Neue',sans-serif; font-size:var(--f-xl); color:var(--muted);
+  .cit-tot { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-xl); color:var(--muted);
              line-height:1; flex:none; margin-left:var(--sp-4); }
   /* Citaciones agrupadas por puesto: el cartel de cada grupo ocupa las dos columnas */
   .pos-h { grid-column:1 / -1; display:flex; align-items:center; gap:var(--sp-4); margin-top:var(--sp-4); }
@@ -218,7 +221,7 @@
   .dcat-caja summary { cursor:pointer; font-size:var(--f-sm); font-weight:600; }
   .dcat-ayuda { font-size:var(--f-micro); color:var(--muted); line-height:1.5; margin:var(--sp-3) 0 var(--sp-4); }
   .dcat-fila { display:flex; align-items:center; gap:var(--sp-2); padding:var(--sp-2) 0; }
-  .dcat-nom { width:44px; flex:none; font-family:'Bebas Neue',sans-serif; font-size:var(--f-md); letter-spacing:1px; color:var(--muted); }
+  .dcat-nom { width:44px; flex:none; font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-md); letter-spacing:1px; color:var(--muted); }
   .dcat-dia { flex:1; display:flex; flex-direction:column; align-items:center; gap:2px; font-size:var(--f-micro); background:var(--surface2); border:1px solid var(--border); border-radius:var(--r-sm); padding:var(--sp-2) 0; cursor:pointer; }
   .dcat-dia.on { border-color:var(--accent); }
   .dcat-b { flex:1; padding:var(--sp-3) 0; text-align:center; min-width:0; font-size:var(--f-micro); }
@@ -242,7 +245,7 @@
   .uso-t b { font-size:var(--f-md); font-weight:600; display:flex; align-items:center; gap:var(--sp-3); }
   .uso-pto { width:9px; height:9px; border-radius:50%; flex:none; }
   .uso-sub { font-size:var(--f-micro); color:var(--muted); font-weight:400; line-height:1.3; }
-  .uso-n { font-family:'Bebas Neue',sans-serif; font-size:var(--f-lg); text-align:right; min-width:58px; }
+  .uso-n { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-lg); text-align:right; min-width:58px; }
   .uso-n small { font-family:'DM Sans',sans-serif; font-size:var(--f-micro); color:var(--muted); }
   .uso-bar { flex:1 1 100%; margin:0; }
   .uso-barras { display:flex; align-items:flex-end; gap:3px; height:84px; }
@@ -382,7 +385,7 @@
 
   .count-bar { background:var(--surface2); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-5) var(--sp-6); margin-bottom:var(--sp-5); display:flex; align-items:center; justify-content:space-around; }
   .ci { text-align:center; }
-  .cn { font-family:'Bebas Neue',sans-serif; font-size:var(--f-2xl); line-height:1; }
+  .cn { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-2xl); line-height:1; }
   .cl { font-size:var(--f-micro); color:var(--muted); margin-top:var(--sp-1); }
 
   .qrow { display:flex; gap:var(--sp-4); margin-bottom:var(--sp-5); flex-wrap:wrap; }
@@ -418,23 +421,23 @@
   .pill-r { background:rgba(255,23,68,0.12); color:var(--red); }
   .pill-y { background:rgba(255,171,64,0.14); color:var(--yellow); }
 
-  .rbadge { font-family:'Bebas Neue',sans-serif; font-size:var(--f-md); letter-spacing:1px; padding:var(--sp-1) var(--sp-4); border-radius:var(--r-sm); display:inline-block; margin-left:var(--sp-3); vertical-align:middle; }
+  .rbadge { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-md); letter-spacing:1px; padding:var(--sp-1) var(--sp-4); border-radius:var(--r-sm); display:inline-block; margin-left:var(--sp-3); vertical-align:middle; }
   .rV { background:rgba(34,85,238,0.15); color:var(--green); }
   .rL { background:rgba(255,23,68,0.12); color:var(--red); }
   .rE { background:rgba(255,171,64,0.12); color:var(--yellow); }
 
-  .stitle { font-family:'Bebas Neue',sans-serif; font-size:var(--f-lg); letter-spacing:2px; color:var(--muted); margin-bottom:var(--sp-5); margin-top:var(--sp-7); text-transform:uppercase; }
+  .stitle { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-lg); letter-spacing:2px; color:var(--muted); margin-bottom:var(--sp-5); margin-top:var(--sp-7); text-transform:uppercase; }
   .stitle:first-child { margin-top:0; }
 
   .recbar { display:flex; gap:var(--sp-4); margin-bottom:var(--sp-5); }
   .recitem { flex:1; background:var(--surface2); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-5); text-align:center; }
-  .recnum { font-family:'Bebas Neue',sans-serif; font-size:var(--f-2xl); line-height:1; }
+  .recnum { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-2xl); line-height:1; }
   .reclbl { font-size:var(--f-micro); color:var(--muted); margin-top:var(--sp-1); }
 
   .statcard { background:var(--surface2); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-5) var(--sp-6); margin-bottom:var(--sp-4); }
   .stattop { display:flex; justify-content:space-between; align-items:center; margin-bottom:var(--sp-4); }
   .statname { font-weight:600; font-size:var(--f-md); }
-  .statpct { font-family:'Bebas Neue',sans-serif; font-size:var(--f-xl); }
+  .statpct { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-xl); }
   .statpct.hi { color:var(--green); } .statpct.mid { color:var(--yellow); } .statpct.low { color:var(--red); }
   .prog { height:5px; background:var(--border); border-radius:var(--r-sm); overflow:hidden; }
   .progf { height:100%; border-radius:var(--r-sm); transition:width 0.6s ease; }
@@ -453,7 +456,7 @@
   .score-row { display:flex; align-items:center; gap:var(--sp-3); margin-top:var(--sp-5); }
   .score-lbl { font-size:var(--f-micro); color:var(--muted); text-transform:uppercase; letter-spacing:1px; font-weight:600; white-space:nowrap; }
   .score-inp { text-align:center; width:46px; padding:var(--sp-4) var(--sp-2) !important; }
-  .score-sep { color:var(--muted); font-family:'Bebas Neue',sans-serif; font-size:var(--f-xl); line-height:1; flex-shrink:0; }
+  .score-sep { color:var(--muted); font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-xl); line-height:1; flex-shrink:0; }
 
   .empty-msg { text-align:center; color:var(--muted); padding:var(--sp-9) 0; font-size:var(--f-md); }
   .reason-btn { background:transparent; border:1px dashed var(--border); color:var(--muted); font-size:var(--f-micro); padding:var(--sp-2) var(--sp-4); border-radius:var(--r-sm); cursor:pointer; font-family:'DM Sans',sans-serif; font-weight:600; white-space:nowrap; transition:all 0.15s; flex-shrink:0; }
@@ -476,7 +479,7 @@
   /* ── LOGIN ── */
   .login-screen { position:fixed; inset:0; background:var(--bg); display:flex; align-items:center; justify-content:center; z-index:9998; padding:var(--sp-8); }
   .login-box { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-lg); padding:var(--sp-9) var(--sp-8); width:100%; max-width:340px; }
-  .login-logo { font-family:'Bebas Neue',sans-serif; font-size:var(--f-2xl); letter-spacing:4px; color:var(--green); text-align:center; margin-bottom:var(--sp-2); }
+  .login-logo { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-2xl); letter-spacing:4px; color:var(--green); text-align:center; margin-bottom:var(--sp-2); }
   .login-sub { font-size:var(--f-micro); color:var(--muted); text-align:center; letter-spacing:2px; text-transform:uppercase; margin-bottom:var(--sp-8); }
   .login-field { margin-bottom:var(--sp-6); }
   .login-field label { display:block; font-size:var(--f-micro); color:var(--muted); text-transform:uppercase; letter-spacing:1px; font-weight:600; margin-bottom:var(--sp-3); }
@@ -492,7 +495,7 @@
   .logout-btn:hover { border-color:var(--red); color:var(--red); }
 
   .loading-screen { position:fixed; inset:0; background:var(--bg); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:0; z-index:9999; }
-  .loading-logo { font-family:'Bebas Neue',sans-serif; font-size:var(--f-3xl); letter-spacing:5px; color:var(--text); margin-bottom:var(--sp-3); }
+  .loading-logo { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-3xl); letter-spacing:5px; color:var(--text); margin-bottom:var(--sp-3); }
   .loading-logo-img { width:190px; max-width:60vw; height:auto; display:block; margin:0 auto var(--sp-5); }
   .loading-accent { width:32px; height:3px; background:var(--green); border-radius:var(--r-sm); margin-bottom:var(--sp-7); }
   .loading-sub { font-size:var(--f-micro); color:var(--green); letter-spacing:3px; text-transform:uppercase; margin-bottom:var(--sp-8); }
@@ -552,9 +555,9 @@
   /* ── TABLAS ── */
   .res-card { background:var(--surface2); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-5) var(--sp-6); margin-bottom:var(--sp-4); }
   .res-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:var(--sp-3); }
-  .res-fecha { font-family:'Bebas Neue',sans-serif; font-size:var(--f-md); letter-spacing:1px; color:var(--muted); }
+  .res-fecha { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-md); letter-spacing:1px; color:var(--muted); }
   .res-rival { font-weight:600; font-size:var(--f-md); }
-  .res-score { font-family:'Bebas Neue',sans-serif; font-size:var(--f-2xl); letter-spacing:2px; }
+  .res-score { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-2xl); letter-spacing:2px; }
   .res-score.win { color:var(--win); }
   .res-score.draw { color:var(--yellow); }
   .res-score.loss { color:var(--red); }
@@ -563,7 +566,7 @@
   .res-cond.visita { background:rgba(255,171,64,0.15); color:var(--yellow); }
   .compare-card { background:var(--surface2); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-6) var(--sp-6); margin-bottom:var(--sp-5); }
   .compare-row { display:flex; align-items:center; gap:var(--sp-4); margin-bottom:var(--sp-4); }
-  .compare-team { font-family:'Bebas Neue',sans-serif; font-size:var(--f-lg); letter-spacing:1px; }
+  .compare-team { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-lg); letter-spacing:1px; }
   .compare-team.us { color:var(--green); }
   .compare-team.them { color:var(--muted); }
   .compare-stat { display:flex; align-items:center; gap:var(--sp-3); margin-bottom:var(--sp-3); }
@@ -571,7 +574,7 @@
   .compare-bar-wrap { flex:1; height:6px; background:var(--border); border-radius:var(--r-sm); overflow:hidden; }
   .compare-bar-us { height:100%; border-radius:var(--r-sm); background:var(--green); transition:width 0.5s; }
   .compare-bar-them { height:100%; border-radius:var(--r-sm); background:#555; transition:width 0.5s; }
-  .compare-val { font-family:'Bebas Neue',sans-serif; font-size:var(--f-lg); width:28px; text-align:right; }
+  .compare-val { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-lg); width:28px; text-align:right; }
   .standings-table { width:100%; border-collapse:collapse; font-size:var(--f-sm); margin-top:var(--sp-2); }
   .standings-table th { color:var(--muted); font-weight:600; text-transform:uppercase; font-size:var(--f-micro); letter-spacing:0.5px; padding:var(--sp-2) var(--sp-3); text-align:center; border-bottom:1px solid var(--border); }
   .standings-table th:first-child { text-align:left; }
@@ -625,7 +628,7 @@
   .coord-view.active { display:block; }
   .kpi-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:var(--sp-4); margin-bottom:var(--sp-5); }
   .kpi-card { background:var(--surface2); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-5) var(--sp-6); }
-  .kpi-num { font-family:'Bebas Neue',sans-serif; font-size:var(--f-2xl); line-height:1; }
+  .kpi-num { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-2xl); line-height:1; }
   .kpi-lbl { font-size:var(--f-micro); color:var(--muted); margin-top:var(--sp-1); letter-spacing:0.5px; text-transform:uppercase; }
   .crd-row { background:var(--surface2); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-5) var(--sp-5); margin-bottom:var(--sp-4); }
   .crd-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:var(--sp-2); }
@@ -643,10 +646,10 @@
   .cfilter { padding:var(--sp-3) var(--sp-5); border-radius:var(--r-full); border:1px solid var(--border); background:transparent; color:var(--muted); font-size:var(--f-sm); cursor:pointer; font-family:'DM Sans',sans-serif; white-space:nowrap; transition:all 0.15s; flex-shrink:0; }
   .cfilter.on { border-color:#4a9eff; color:#4a9eff; background:rgba(74,158,255,0.08); }
   .wa-tag { background:rgba(37,211,102,0.12); color:#25D366; border-radius:var(--r-sm); font-size:var(--f-micro); font-weight:700; padding:var(--sp-1) var(--sp-3); margin-left:var(--sp-2); }
-  .csec { font-family:'Bebas Neue',sans-serif; font-size:var(--f-lg); letter-spacing:2px; color:var(--muted); margin-bottom:var(--sp-5); margin-top:var(--sp-7); text-transform:uppercase; }
+  .csec { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-lg); letter-spacing:2px; color:var(--muted); margin-bottom:var(--sp-5); margin-top:var(--sp-7); text-transform:uppercase; }
   .csec:first-child { margin-top:0; }
   .fecha-bar { background:var(--surface2); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-5) var(--sp-5); margin-bottom:var(--sp-4); }
-  .liga-pos { font-family:'Bebas Neue',sans-serif; font-size:var(--f-3xl); line-height:1; width:40px; text-align:center; flex-shrink:0; }
+  .liga-pos { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-3xl); line-height:1; width:40px; text-align:center; flex-shrink:0; }
   .stbl { width:100%; border-collapse:collapse; font-size:var(--f-sm); }
   .stbl th { color:var(--muted); font-weight:600; text-transform:uppercase; font-size:var(--f-micro); letter-spacing:0.5px; padding:var(--sp-3) var(--sp-3); text-align:center; border-bottom:1px solid var(--border); }
   .stbl td { padding:var(--sp-3) var(--sp-3); text-align:center; border-bottom:1px solid rgba(255,255,255,0.04); }
@@ -675,7 +678,7 @@
                background:var(--loss); color:#fff; font-size:var(--f-micro); font-weight:700;
                display:flex; align-items:center; justify-content:center; }
 
-  .csec { font-family:'Bebas Neue',sans-serif; font-size:var(--f-lg); letter-spacing:2px;
+  .csec { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-lg); letter-spacing:2px;
           color:var(--muted); text-transform:uppercase; margin:var(--sp-7) 0 var(--sp-4);
           display:flex; align-items:center; gap:var(--sp-3); }
   .csec:first-child { margin-top:0; }
@@ -689,9 +692,9 @@
 
   .cet { font-size:var(--f-micro); color:var(--muted); text-transform:uppercase;
          letter-spacing:1.5px; font-weight:700; }
-  .cbig { font-family:'Bebas Neue',sans-serif; font-size:var(--f-2xl); letter-spacing:2px;
+  .cbig { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-2xl); letter-spacing:2px;
           line-height:1.1; margin-top:var(--sp-2); }
-  .cnum { font-family:'Bebas Neue',sans-serif; font-size:var(--f-xl); color:var(--accent); }
+  .cnum { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-xl); color:var(--accent); }
 
   .cgrid { display:grid; grid-template-columns:1fr; gap:var(--sp-4); }
   /* Los números chicos van SIEMPRE en fila: apilados en el celular estiraban
@@ -732,7 +735,7 @@
   .cpend .que { font-size:var(--f-sm); color:var(--muted); margin-top:var(--sp-1); }
 
   .ckpi { text-align:center; padding:var(--sp-5) var(--sp-3); }
-  .ckpi .n { font-family:'Bebas Neue',sans-serif; font-size:var(--f-2xl); line-height:1; }
+  .ckpi .n { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-2xl); line-height:1; }
   .ckpi .l { font-size:var(--f-micro); color:var(--muted); text-transform:uppercase;
              letter-spacing:1px; margin-top:var(--sp-2); }
   .ckpi .n.win { color:var(--win); } .ckpi .n.draw { color:var(--draw); }
@@ -769,7 +772,7 @@
           border-bottom:1px solid rgba(255,255,255,.04); }
   .crow:last-child { border-bottom:none; }
   .crow .nom { flex:1; min-width:0; font-weight:500; font-size:var(--f-md); }
-  .crow .val { font-family:'Bebas Neue',sans-serif; font-size:var(--f-xl); flex:none; }
+  .crow .val { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-xl); flex:none; }
   .crow .det { font-size:var(--f-sm); color:var(--muted); flex:none; }
 
   .ctbl { width:100%; border-collapse:collapse; font-size:var(--f-sm); }
@@ -790,7 +793,7 @@
             padding:var(--sp-8) var(--sp-5); border:1px dashed var(--border);
             border-radius:var(--r-md); line-height:1.6; }
 
-  .cres { font-family:'Bebas Neue',sans-serif; font-size:var(--f-lg); letter-spacing:1px; }
+  .cres { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-lg); letter-spacing:1px; }
   .cres.V { color:var(--win); } .cres.E { color:var(--draw); } .cres.L { color:var(--loss); }
 
   .cbtn { padding:var(--sp-3) var(--sp-5); border-radius:var(--r-sm); cursor:pointer;
@@ -818,7 +821,7 @@
   /* OJO con el nombre: .pc ya existe como estado del punto de la racha
      (.pt.pc = jugó todo). Llamar igual al porcentaje hacía que este ancho de
      44px se aplicara a los puntos y se vieran como óvalos. */
-  .cjug .pcent { font-family:'Bebas Neue',sans-serif; font-size:var(--f-lg); flex:none; width:44px; text-align:right; }
+  .cjug .pcent { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-lg); flex:none; width:44px; text-align:right; }
   .cjug .racha { margin:0; }
   @media (max-width:520px){ .cjug .racha { display:none; } }
 
@@ -828,7 +831,7 @@
   @media (min-width:600px){ .cdlg { align-items:center; } }
   .cdlg .caja { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-lg);
                 padding:var(--sp-6); width:100%; max-width:460px; max-height:88vh; overflow-y:auto; }
-  .cdlg h3 { font-family:'Bebas Neue',sans-serif; font-size:var(--f-xl); letter-spacing:2px;
+  .cdlg h3 { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-xl); letter-spacing:2px;
              font-weight:400; margin-bottom:var(--sp-2); }
   .cdlg .pie { font-size:var(--f-sm); color:var(--muted); line-height:1.6; margin-bottom:var(--sp-5); }
   .cwa { background:#0b3d2e; border:1px solid #17614a; border-radius:var(--r-md);
@@ -855,7 +858,7 @@
   .rz-eq.v { text-align:right; }
   .rz-eq.gana { font-weight:800; color:var(--win); }
   .rz-eq.pierde { color:var(--muted); }
-  .rz-tot { font-family:'Bebas Neue',sans-serif; font-size:var(--f-2xl); letter-spacing:1px; text-align:center; min-width:62px; line-height:1; }
+  .rz-tot { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-2xl); letter-spacing:1px; text-align:center; min-width:62px; line-height:1; }
   .rz-tot small { display:block; font-family:'DM Sans',sans-serif; font-size:9px; color:var(--muted); letter-spacing:.5px; margin-top:2px; }
   .rz-cats { display:grid; gap:3px; margin-top:var(--sp-5); }
   .rz-c { text-align:center; border-radius:var(--r-sm); padding:4px 0 3px; background:var(--surface2); }
@@ -869,7 +872,7 @@
   .rz-fila { display:grid; grid-template-columns:1fr auto 1fr; gap:var(--sp-4); align-items:center; padding:var(--sp-4) var(--sp-2); border-bottom:1px solid var(--border); }
   .rz-fila:last-child { border-bottom:none; }
   .rz-fila.nos { background:rgba(var(--accent-rgb),0.12); border-radius:var(--r-sm); }
-  .rz-fila .res { font-family:'Bebas Neue',sans-serif; font-size:var(--f-xl); min-width:52px; text-align:center; }
+  .rz-fila .res { font-family:var(--font-display);font-weight:700;text-transform:uppercase; font-size:var(--f-xl); min-width:52px; text-align:center; }
   .rz-libre { font-size:var(--f-sm); color:var(--muted); text-align:center; margin-top:var(--sp-3); }
 </style>
 </head>
@@ -908,7 +911,7 @@
 
 <div id="resetPasswordScreen" style="display:none;position:fixed;inset:0;background:#07186b;z-index:10000;display:none;flex-direction:column;align-items:center;justify-content:center;padding:var(--sp-8);">
   <div style="max-width:400px;width:100%;">
-    <div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-2xl);letter-spacing:4px;color:var(--text);margin-bottom:var(--sp-2);">MI PLANTEL</div>
+    <div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-2xl);letter-spacing:4px;color:var(--text);margin-bottom:var(--sp-2);">MI PLANTEL</div>
     <div style="width:32px;height:3px;background:var(--accent);border-radius:var(--r-sm);margin-bottom:var(--sp-8);"></div>
     <div style="font-size:var(--f-sm);color:var(--win);letter-spacing:3px;text-transform:uppercase;margin-bottom:var(--sp-4);">Bienvenido</div>
     <div style="font-size:var(--f-lg);font-weight:600;color:var(--text);margin-bottom:var(--sp-3);">Creá tu contraseña</div>
@@ -1213,7 +1216,7 @@
 <div id="nombreModal" style="display:none;position:fixed;inset:0;background:rgba(3,8,40,0.88);z-index:10003;align-items:center;justify-content:center;padding:var(--sp-6)">
   <div style="background:var(--surface);border:1px solid var(--accent);border-radius:var(--r-lg);padding:var(--sp-8);width:100%;max-width:400px;box-shadow:0 20px 60px rgba(0,0,0,.55)">
     <div style="font-size:var(--f-micro);font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:var(--sp-3)">Bienvenido a MI PLANTEL</div>
-    <div style="font-family:'Bebas Neue',sans-serif;font-size:var(--f-2xl);letter-spacing:1px;line-height:1.05;margin-bottom:var(--sp-4)">¿Cómo te llamás?</div>
+    <div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-2xl);letter-spacing:1px;line-height:1.05;margin-bottom:var(--sp-4)">¿Cómo te llamás?</div>
     <div style="font-size:var(--f-md);color:var(--muted);line-height:1.45;margin-bottom:var(--sp-6)">Tu nombre lo ven los otros profes y el coordinador de tu club, por ejemplo en los avisos de cumpleaños. Se pide una sola vez.</div>
     <label for="nombreModalInput" style="display:block;font-size:var(--f-sm);color:var(--muted);margin-bottom:var(--sp-2)">Nombre y apellido</label>
     <input id="nombreModalInput" type="text" autocomplete="name" maxlength="40" style="width:100%;box-sizing:border-box;padding:var(--sp-5);background:var(--surface2);border:1px solid var(--accent);border-radius:var(--r-md);color:var(--text);font-size:var(--f-lg);font-family:'DM Sans',sans-serif;margin-bottom:var(--sp-5)" onkeydown="if(event.key==='Enter')window.nombreGuardar()">
@@ -1284,7 +1287,7 @@
 <div id="saClubModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:9999;overflow-y:auto;padding:var(--sp-6);">
   <div style="background:#07186b;border:1px solid var(--border);border-radius:var(--r-md);max-width:480px;margin:0 auto;">
     <div style="background:var(--surface);border-bottom:1px solid var(--border);padding:var(--sp-5) var(--sp-6);display:flex;align-items:center;justify-content:space-between;border-radius:var(--r-md) var(--r-md) 0 0;">
-      <div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-lg);letter-spacing:2px;color:var(--accent);" id="saModalTitle">Nuevo Club</div>
+      <div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);letter-spacing:2px;color:var(--accent);" id="saModalTitle">Nuevo Club</div>
       <button onclick="window.saCloseModal()" style="background:transparent;border:none;color:var(--muted);font-size:var(--f-xl);cursor:pointer;">✕</button>
     </div>
     <div style="padding:var(--sp-6);" id="saModalBody">
@@ -2427,7 +2430,7 @@ function _showCatSelector(cats, conCoord){
 
   sel.innerHTML = `
     <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--sp-9) var(--sp-8);width:100%;max-width:340px;">
-      <div style="font-family:'Bebas Neue',sans-serif;font-size:var(--f-xl);letter-spacing:3px;color:var(--green);text-align:center;margin-bottom:var(--sp-2);">MI PLANTEL</div>
+      <div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);letter-spacing:3px;color:var(--green);text-align:center;margin-bottom:var(--sp-2);">MI PLANTEL</div>
       <div style="font-size:var(--f-sm);color:var(--muted);text-align:center;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:var(--sp-8);">${conCoord ? 'Seleccioná a dónde entrar' : 'Seleccioná tu categoría'}</div>
       ${btns}
     </div>`;
@@ -4062,7 +4065,7 @@ let catBadge = document.getElementById('catBadge');
 if(!catBadge){
   catBadge = document.createElement('span');
   catBadge.id = 'catBadge';
-  catBadge.style.cssText = 'background:rgba(34,85,238,0.15);color:var(--green);font-family:Bebas Neue,sans-serif;font-size:var(--f-md);letter-spacing:1px;padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);margin-left:var(--sp-3);';
+  catBadge.style.cssText = 'background:rgba(34,85,238,0.15);color:var(--green);font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-md);letter-spacing:1px;padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);margin-left:var(--sp-3);';
   logoutBtn.parentNode.insertBefore(catBadge, logoutBtn);
 }
 catBadge.textContent = catMayus(cat) || String(cat).toUpperCase();
@@ -5428,7 +5431,7 @@ function renderStats(mf){
   const cAnio=document.createElement('div');
   cAnio.style.cssText='background:var(--surface2);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-5) var(--sp-5) var(--sp-4);cursor:pointer;transition:border-color 0.2s'+(!selStatsMonth?';border-color:var(--green)':'');
   cAnio.onclick=()=>renderStats(null);
-  cAnio.innerHTML='<div style="font-weight:600;font-size:var(--f-md);margin-bottom:var(--sp-1)">Año completo</div><div style="font-size:var(--f-micro);color:var(--muted)">'+totAnioEnt+' entrename.</div><div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:var(--green);margin-top:var(--sp-2)">'+avgAnio+'%</div>';
+  cAnio.innerHTML='<div style="font-weight:600;font-size:var(--f-md);margin-bottom:var(--sp-1)">Año completo</div><div style="font-size:var(--f-micro);color:var(--muted)">'+totAnioEnt+' entrename.</div><div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:var(--green);margin-top:var(--sp-2)">'+avgAnio+'%</div>';
   grid.appendChild(cAnio);
   allM.forEach(m=>{
     const sess=Object.keys(attendance).filter(d=>d.startsWith(m)),tot=sess.length;
@@ -5436,7 +5439,7 @@ function renderStats(mf){
     const [y,mo]=m.split('-'),c=document.createElement('div');
     c.style.cssText='background:var(--surface2);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-5) var(--sp-5) var(--sp-4);cursor:pointer;transition:border-color 0.2s'+(selStatsMonth===m?';border-color:var(--green)':'');
     c.onclick=()=>renderStats(selStatsMonth===m?null:m);
-    c.innerHTML='<div style="font-weight:600;font-size:var(--f-md);margin-bottom:var(--sp-1)">'+MONTHS_ES[parseInt(mo)-1]+' '+y.slice(2)+'</div><div style="font-size:var(--f-micro);color:var(--muted)">'+tot+' entrename.</div><div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:var(--green);margin-top:var(--sp-2)">'+avg+'%</div>';
+    c.innerHTML='<div style="font-weight:600;font-size:var(--f-md);margin-bottom:var(--sp-1)">'+MONTHS_ES[parseInt(mo)-1]+' '+y.slice(2)+'</div><div style="font-size:var(--f-micro);color:var(--muted)">'+tot+' entrename.</div><div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:var(--green);margin-top:var(--sp-2)">'+avg+'%</div>';
     grid.appendChild(c);
   });
   const fd=Object.keys(attendance).filter(d=>!mf||d.startsWith(mf));
@@ -5741,7 +5744,7 @@ window.loadFecha=function(val){
     selectedCamisetero=citaciones[key].camisetero||null;
     const saved=citaciones[key];
     const resCls=saved.result==='V'?'rV':saved.result==='L'?'rL':saved.result==='E'?'rE':'';
-    const resStr=saved.result?'<span class="rbadge '+resCls+'">'+saved.result+'</span>'+(saved.score?' <span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-lg)">'+saved.score+'</span>':''):'';
+    const resStr=saved.result?'<span class="rbadge '+resCls+'">'+saved.result+'</span>'+(saved.score?' <span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg)">'+saved.score+'</span>':''):'';
     const camStr=saved.camisetero?'<span style="font-size:var(--f-sm);color:var(--yellow)">&#128085; Camisetas: '+saved.camisetero+'</span>':'';
     const subHtml=(resStr||camStr)?('<div style="display:flex;gap:var(--sp-4);align-items:center;flex-wrap:wrap;margin-top:var(--sp-2)">'+resStr+camStr+'</div>'):'Editá los citados para este partido';
     document.getElementById('fixtureSubEl').innerHTML=subHtml;
@@ -7098,7 +7101,7 @@ function renderFormacion(){
       const condCls = curData.condicion==='L'?'fb-local':'fb-visit';
       const esProximo = _formacionCurrentKey===proximoKey;
       const rd = _getResultData(_formacionCurrentKey);
-      const resHtml = rd ? '<span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-md);letter-spacing:1px;padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);display:inline-block;margin-left:var(--sp-3);vertical-align:middle;background:'+rd.bg+';color:'+rd.color+';">'+rd.score+'</span>' : '';
+      const resHtml = rd ? '<span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-md);letter-spacing:1px;padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);display:inline-block;margin-left:var(--sp-3);vertical-align:middle;background:'+rd.bg+';color:'+rd.color+';">'+rd.score+'</span>' : '';
       const citCount = (curData.citados||[]).length;
       const volverLabel = proximoF ? 'F'+proximoF.fecha+' vs '+_fmtRival(proximoF.rival) : '';
       const volverBtn = (!esProximo && proximoKey) ? '<button id="formVolverBtn" style="margin-top:var(--sp-3);background:rgba(34,205,120,.12);border:1px solid rgba(34,205,120,.3);color:var(--win);font-size:var(--f-micro);font-weight:700;padding:var(--sp-2) var(--sp-4);border-radius:var(--r-sm);cursor:pointer;font-family:DM Sans,sans-serif;">&#8594; Ir al próximo ('+volverLabel+')</button>' : '';
@@ -7202,7 +7205,7 @@ function renderFormacionHistorial(){
     div.style.cssText = 'padding:var(--sp-4) var(--sp-5);display:flex;align-items:center;justify-content:space-between;cursor:pointer;border-bottom:1px solid rgba(255,255,255,.04);background:'+(isActual?'rgba(106,189,230,.15)':'transparent')+';'+(isActual?'border-left:2px solid var(--green);':'');
     const condLabel = condicion==='L'?'Local':'Visita';
     const condCls = condicion==='L'?'fb-local':'fb-visit';
-    const resHtml = rd ? '<span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-sm);letter-spacing:1px;padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);display:inline-block;margin-left:var(--sp-2);vertical-align:middle;background:'+rd.bg+';color:'+rd.color+';">'+rd.score+'</span>' : '';
+    const resHtml = rd ? '<span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-sm);letter-spacing:1px;padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);display:inline-block;margin-left:var(--sp-2);vertical-align:middle;background:'+rd.bg+';color:'+rd.color+';">'+rd.score+'</span>' : '';
     const tag = tieneForm ? '<span style="font-size:var(--f-micro);color:var(--win);font-weight:700;">&#10003; guardada</span>' : '<span style="font-size:var(--f-micro);color:var(--muted);">sin form.</span>';
     const left = document.createElement('div');
     left.innerHTML = '<div style="font-size:var(--f-micro);font-weight:700;color:'+( labelTop?'var(--win)':'var(--muted)')+';margin-bottom:var(--sp-1);">'+(labelTop||fLbl+' &middot; <span class="fixture-badge '+condCls+'" style="font-size:var(--f-micro);">'+condLabel+'</span>')+'</div>'
@@ -7704,14 +7707,14 @@ async function renderPosPartido(){
     const isEdit=_ppEditKey===key;
     const esExtra=!!m.tipo;
     const tipoLabel=m.tipo==='torneo'?(m.torneo_nombre||'Torneo'):'Amistoso';
-    const scoreHtml=rd?`<span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);letter-spacing:2px;color:${rd.col};">${rd.score}</span>`:'';
+    const scoreHtml=rd?`<span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);letter-spacing:2px;color:${rd.col};">${rd.score}</span>`:'';
     const badgeHtml=cargado
       ?`<span style="font-size:var(--f-micro);font-weight:700;padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);background:rgba(34,205,120,.12);color:var(--win);border:1px solid rgba(34,205,120,.3);">&#10003; Cargado</span>`
       :`<span style="font-size:var(--f-micro);font-weight:700;padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);background:rgba(var(--draw-rgb),0.12);color:var(--yellow);border:1px solid rgba(var(--draw-rgb),0.3);">Cargar &#9660;</span>`;
     const extraBadge=esExtra?`<div style="margin-bottom:var(--sp-2)"><span style="background:rgba(77,115,245,0.15);color:#7a9af7;font-size:var(--f-micro);padding:var(--sp-1) var(--sp-4);border-radius:var(--r-full);font-weight:700;text-transform:uppercase">${tipoLabel}</span></div>`:'';
     const headerTitle=esExtra
       ?`<div style="font-size:var(--f-md);font-weight:600;">vs ${_fmtRival(m.rival)}</div>`
-      :`<div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-sm);letter-spacing:1px;color:var(--muted);">F${m.fecha||'?'} &middot; ${_fmtRival(m.rival)}</div>`;
+      :`<div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-sm);letter-spacing:1px;color:var(--muted);">F${m.fecha||'?'} &middot; ${_fmtRival(m.rival)}</div>`;
 
     h+=`<div class="card" style="margin-bottom:var(--sp-4);">`;
     h+=`<div class="ctop pp-toggle" data-key="${key}" style="cursor:pointer;">
@@ -7740,9 +7743,9 @@ async function renderPosPartido(){
         h+=`<div style="margin-bottom:var(--sp-5);">
           <div style="font-size:var(--f-micro);color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:600;margin-bottom:var(--sp-4);">Resultado</div>
           <div style="display:flex;align-items:center;gap:var(--sp-4);margin-bottom:var(--sp-5);">
-            <input type="number" min="0" data-pp-gf="1" value="${mgf}" placeholder="0" style="width:56px;text-align:center;font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);padding:var(--sp-3) var(--sp-2);border-radius:var(--r-md);border:1px solid var(--border);background:var(--bg);color:var(--text);" />
+            <input type="number" min="0" data-pp-gf="1" value="${mgf}" placeholder="0" style="width:56px;text-align:center;font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);padding:var(--sp-3) var(--sp-2);border-radius:var(--r-md);border:1px solid var(--border);background:var(--bg);color:var(--text);" />
             <span style="font-size:var(--f-lg);color:var(--muted);">—</span>
-            <input type="number" min="0" data-pp-gc="1" value="${mgc}" placeholder="0" style="width:56px;text-align:center;font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);padding:var(--sp-3) var(--sp-2);border-radius:var(--r-md);border:1px solid var(--border);background:var(--bg);color:var(--text);" />
+            <input type="number" min="0" data-pp-gc="1" value="${mgc}" placeholder="0" style="width:56px;text-align:center;font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);padding:var(--sp-3) var(--sp-2);border-radius:var(--r-md);border:1px solid var(--border);background:var(--bg);color:var(--text);" />
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:var(--sp-3);">
             <button data-pp-res="V" style="padding:var(--sp-4) 0;font-size:var(--f-sm);font-weight:600;border-radius:var(--r-md);cursor:pointer;${btnV}">Victoria</button>
@@ -7767,7 +7770,7 @@ async function renderPosPartido(){
           <div style="font-weight:500;font-size:var(--f-md);flex:1;">${nombre}</div>
           <div style="display:flex;align-items:center;gap:var(--sp-3);${golOff}">
             <button data-pp-menos="${enc}" style="width:26px;height:26px;border-radius:50%;border:1px solid ${g>0?'var(--red)':'var(--border)'};background:transparent;color:${g>0?'var(--red)':'var(--text)'};font-size:var(--f-lg);cursor:pointer;line-height:1;">&#8722;</button>
-            <span style="width:16px;text-align:center;font-family:Bebas Neue,sans-serif;font-size:var(--f-lg);">${g}</span>
+            <span style="width:16px;text-align:center;font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);">${g}</span>
             <button data-pp-mas="${enc}" style="width:26px;height:26px;border-radius:50%;border:none;background:var(--green);color:#000;font-size:var(--f-lg);cursor:pointer;font-weight:700;line-height:1;">+</button>
           </div>
           <button data-pp-jugo="${enc}" class="jchip j-${_jugoDe(st2)}" style="margin-left:var(--sp-3)">${JUGO_ET[_jugoDe(st2)]}</button>
@@ -7779,7 +7782,7 @@ async function renderPosPartido(){
         <span style="font-size:var(--f-md);color:var(--muted);flex:1;">En contra</span>
         <div style="display:flex;align-items:center;gap:var(--sp-3);">
           <button data-pp-ec-menos="1" style="width:26px;height:26px;border-radius:50%;border:1px solid var(--border);background:transparent;color:var(--text);font-size:var(--f-lg);cursor:pointer;line-height:1;">&#8722;</button>
-          <span style="width:16px;text-align:center;font-family:Bebas Neue,sans-serif;font-size:var(--f-lg);color:var(--red);">${ec}</span>
+          <span style="width:16px;text-align:center;font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);color:var(--red);">${ec}</span>
           <button data-pp-ec-mas="1" style="width:26px;height:26px;border-radius:50%;border:none;background:var(--green);color:#000;font-size:var(--f-lg);cursor:pointer;font-weight:700;line-height:1;">+</button>
         </div>
       </div>`;
@@ -7829,9 +7832,9 @@ async function renderPosPartido(){
       h+=`<tr>
         <td style="padding:var(--sp-3) var(--sp-3);border-bottom:1px solid rgba(255,255,255,.04);text-align:center;font-weight:700;color:${col};">${pos}</td>
         <td style="padding:var(--sp-3) var(--sp-3);border-bottom:1px solid rgba(255,255,255,.04);font-weight:500;">${j.nombre}</td>
-        <td style="padding:var(--sp-3) var(--sp-3);border-bottom:1px solid rgba(255,255,255,.04);text-align:center;"><span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-lg);">${j.g2026||'—'}</span></td>
+        <td style="padding:var(--sp-3) var(--sp-3);border-bottom:1px solid rgba(255,255,255,.04);text-align:center;"><span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);">${j.g2026||'—'}</span></td>
         ${AÑOS_CON_DATOS.map(y=>`<td style="padding:var(--sp-3) var(--sp-3);border-bottom:1px solid rgba(255,255,255,.04);text-align:center;font-size:var(--f-sm);color:var(--muted);">${j.histAnios[y]||'—'}</td>`).join('')}
-        <td style="padding:var(--sp-3) var(--sp-2);border-bottom:1px solid rgba(255,255,255,.04);text-align:center;"><span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-lg);color:var(--win);">${j.total}</span></td>
+        <td style="padding:var(--sp-3) var(--sp-2);border-bottom:1px solid rgba(255,255,255,.04);text-align:center;"><span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);color:var(--win);">${j.total}</span></td>
       </tr>`;
     });
 
@@ -7839,9 +7842,9 @@ async function renderPosPartido(){
       h+=`<tr>
         <td style="padding:var(--sp-3) var(--sp-3);text-align:center;color:var(--muted);">—</td>
         <td style="padding:var(--sp-3) var(--sp-3);font-size:var(--f-sm);color:var(--muted);">En contra (${ANIO})</td>
-        <td style="padding:var(--sp-3) var(--sp-3);text-align:center;"><span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-lg);color:var(--red);">${enContraTotal}</span></td>
+        <td style="padding:var(--sp-3) var(--sp-3);text-align:center;"><span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);color:var(--red);">${enContraTotal}</span></td>
         ${AÑOS_CON_DATOS.map(()=>`<td></td>`).join('')}
-        <td style="padding:var(--sp-3) var(--sp-3);text-align:center;"><span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-lg);color:var(--red);">${enContraTotal}</span></td>
+        <td style="padding:var(--sp-3) var(--sp-3);text-align:center;"><span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);color:var(--red);">${enContraTotal}</span></td>
       </tr>`;
     }
     h+=`</tbody></table>`;
@@ -8060,9 +8063,9 @@ async function renderTablas(){
       const usCol=valUs>valThem?'var(--win)':valUs===valThem?'var(--text)':'var(--muted)';
       const thCol=valThem>valUs?'var(--win)':valThem===valUs?'var(--text)':'var(--muted)';
       return `<div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:var(--sp-4);padding:var(--sp-4) 0;border-bottom:1px solid rgba(255,255,255,0.05)">
-        <span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:${usCol}">${valUs}</span>
+        <span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:${usCol}">${valUs}</span>
         <span style="font-size:var(--f-micro);color:var(--muted);text-align:center;min-width:52px;text-transform:uppercase;letter-spacing:.5px">${lbl}</span>
-        <span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:${thCol};text-align:right">${valThem}</span>
+        <span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:${thCol};text-align:right">${valThem}</span>
       </div>`;
     };
     html+=_statRow(scPts,'Puntos',rPts);
@@ -8071,15 +8074,15 @@ async function renderTablas(){
     // Forma G/E/P
     html+=`<div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:var(--sp-4);padding:var(--sp-4) 0;border-bottom:1px solid rgba(255,255,255,0.05)">
       <div style="display:flex;gap:var(--sp-5)">
-        <div><div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:var(--win)">${scW}</div><div style="font-size:var(--f-micro);color:var(--muted)">G</div></div>
-        <div><div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:var(--yellow)">${scE}</div><div style="font-size:var(--f-micro);color:var(--muted)">E</div></div>
-        <div><div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:var(--red)">${scL}</div><div style="font-size:var(--f-micro);color:var(--muted)">P</div></div>
+        <div><div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:var(--win)">${scW}</div><div style="font-size:var(--f-micro);color:var(--muted)">G</div></div>
+        <div><div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:var(--yellow)">${scE}</div><div style="font-size:var(--f-micro);color:var(--muted)">E</div></div>
+        <div><div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:var(--red)">${scL}</div><div style="font-size:var(--f-micro);color:var(--muted)">P</div></div>
       </div>
       <span style="font-size:var(--f-micro);color:var(--muted);text-align:center;min-width:52px;text-transform:uppercase;letter-spacing:.5px">Forma</span>
       <div style="display:flex;gap:var(--sp-5);justify-content:flex-end">
-        <div style="text-align:right"><div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:var(--win)">${rW}</div><div style="font-size:var(--f-micro);color:var(--muted)">G</div></div>
-        <div style="text-align:right"><div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:var(--yellow)">${rE}</div><div style="font-size:var(--f-micro);color:var(--muted)">E</div></div>
-        <div style="text-align:right"><div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:var(--red)">${rL}</div><div style="font-size:var(--f-micro);color:var(--muted)">P</div></div>
+        <div style="text-align:right"><div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:var(--win)">${rW}</div><div style="font-size:var(--f-micro);color:var(--muted)">G</div></div>
+        <div style="text-align:right"><div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:var(--yellow)">${rE}</div><div style="font-size:var(--f-micro);color:var(--muted)">E</div></div>
+        <div style="text-align:right"><div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:var(--red)">${rL}</div><div style="font-size:var(--f-micro);color:var(--muted)">P</div></div>
       </div>
     </div>`;
 
@@ -8146,8 +8149,8 @@ async function renderTablas(){
         return `<div style="background:var(--surface2);border:1px solid var(--border);border-radius:var(--r-sm);padding:var(--sp-4) var(--sp-4)">
           <div style="font-size:var(--f-micro);color:var(--muted);margin-bottom:var(--sp-1);${isRight?'text-align:right':''}">F${r.fecha} <span class="res-cond ${condCls}">${condLbl}</span>${rival}</div>
           <div style="display:flex;align-items:baseline;gap:var(--sp-2);${isRight?'justify-content:flex-end':''}">
-            <div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-xl);color:${resCol}">${scoreDisp}</div>
-            <div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-sm);color:${resCol}">${resLbl}</div>
+            <div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);color:${resCol}">${scoreDisp}</div>
+            <div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-sm);color:${resCol}">${resLbl}</div>
           </div></div>`;
       };
       // Sin resultado guardado para esa fecha: puede ser porque de verdad tenía
@@ -9547,7 +9550,7 @@ async function startSuperAdminApp(){
   if(!catBadge){
     catBadge = document.createElement('span');
     catBadge.id = 'catBadge';
-    catBadge.style.cssText = 'background:rgba(255,171,64,0.15);color:var(--yellow);font-family:Bebas Neue,sans-serif;font-size:var(--f-md);letter-spacing:1px;padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);margin-left:var(--sp-3);';
+    catBadge.style.cssText = 'background:rgba(255,171,64,0.15);color:var(--yellow);font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-md);letter-spacing:1px;padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);margin-left:var(--sp-3);';
     document.getElementById('logoutBtn').parentNode.insertBefore(catBadge, document.getElementById('logoutBtn'));
   }
   catBadge.textContent = 'SUPER ADMIN';
@@ -10181,7 +10184,7 @@ window.saRenderStep = async function(step){
     const sel = window._saModal.cats;
     const catBox = function(c){
       const on = sel.includes(c);
-      return `<div onclick="window.saToggleCat('${c}')" style="background:${on?'rgba(106,189,230,.15)':'var(--surface2)'};border:1px solid ${on?'var(--accent)':'var(--border)'};border-radius:var(--r-md);padding:var(--sp-5) var(--sp-2);text-align:center;cursor:pointer;"><div style="font-family:Bebas Neue,sans-serif;font-size:var(--f-lg);color:${on?'var(--accent)':'var(--text)'};">${catCorta(c)}</div><div style="font-size:var(--f-micro);color:${on?'var(--win)':'var(--muted)'};margin-top:var(--sp-1);">${on?'✓ activa':'inactiva'}</div></div>`;
+      return `<div onclick="window.saToggleCat('${c}')" style="background:${on?'rgba(106,189,230,.15)':'var(--surface2)'};border:1px solid ${on?'var(--accent)':'var(--border)'};border-radius:var(--r-md);padding:var(--sp-5) var(--sp-2);text-align:center;cursor:pointer;"><div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);color:${on?'var(--accent)':'var(--text)'};">${catCorta(c)}</div><div style="font-size:var(--f-micro);color:${on?'var(--win)':'var(--muted)'};margin-top:var(--sp-1);">${on?'✓ activa':'inactiva'}</div></div>`;
     };
     // Agrupadas por esquema: así no se mezclan por error categorías de años de
     // nacimiento (infantiles) con las de división (juveniles) en un mismo club.
@@ -10227,7 +10230,7 @@ window.saRenderStep = async function(step){
       const thumbSide = u.invitar!==false ? 'right' : 'left';
       uHtml += `<div style="background:var(--surface2);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-5);margin-bottom:var(--sp-5);">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--sp-5);">
-          <span style="font-family:Bebas Neue,sans-serif;font-size:var(--f-sm);padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);background:rgba(106,189,230,.15);color:var(--accent);border:1px solid rgba(106,189,230,.3);">${catMayus(cat)}</span>
+          <span style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-sm);padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);background:rgba(106,189,230,.15);color:var(--accent);border:1px solid rgba(106,189,230,.3);">${catMayus(cat)}</span>
         </div>
         <div style="display:flex;gap:var(--sp-3);margin-bottom:var(--sp-5);">${rolesHtml}</div>
         <input id="saEmail_${cat}" placeholder="email@club.com" value="${u.email||''}" oninput="window.saSetEmail('${cat}',this.value)" style="width:100%;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-4) var(--sp-5);color:var(--text);font-size:var(--f-md);font-family:DM Sans,sans-serif;outline:none;margin-bottom:var(--sp-4);">
@@ -10499,7 +10502,7 @@ window.saGestionarPlan = async function(clubId){
 
   overlay.innerHTML = `
     <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--sp-8);width:100%;max-width:380px">
-      <div style="font-family:'Bebas Neue',sans-serif;font-size:var(--f-xl);letter-spacing:2px;color:var(--accent);margin-bottom:var(--sp-2)">${icono('tarjeta')} GESTIONAR PLAN</div>
+      <div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);letter-spacing:2px;color:var(--accent);margin-bottom:var(--sp-2)">${icono('tarjeta')} GESTIONAR PLAN</div>
       <div style="font-size:var(--f-md);font-weight:700;margin-bottom:var(--sp-2)">${nombre}</div>
       <div style="font-size:var(--f-sm);color:var(--muted);margin-bottom:var(--sp-6)">
         Plan actual: <b style="color:${planActual==='activo'?'var(--win)':'var(--draw)'}">${planActual==='activo'?'ACTIVO':'TRIAL'}</b>
@@ -11018,7 +11021,7 @@ window.saEditarClub = async function(clubId){
 
   overlay.innerHTML = `
     <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--sp-8);width:100%;max-width:420px;margin:auto">
-      <div style="font-family:'Bebas Neue',sans-serif;font-size:var(--f-xl);letter-spacing:2px;color:var(--accent);margin-bottom:var(--sp-6)">✏️ EDITAR CLUB</div>
+      <div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-xl);letter-spacing:2px;color:var(--accent);margin-bottom:var(--sp-6)">✏️ EDITAR CLUB</div>
       <label style="display:block;font-size:var(--f-micro);color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:700;margin-bottom:var(--sp-2)">Nombre del club</label>
       <input id="editClubNombre" value="${nombre}" style="width:100%;margin-bottom:var(--sp-6);background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:var(--sp-4) var(--sp-5);border-radius:var(--r-md);font-size:var(--f-md);box-sizing:border-box">
       <label style="display:block;font-size:var(--f-micro);color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:700;margin-bottom:var(--sp-2)">Liga</label>
@@ -11217,7 +11220,7 @@ window._saEditUserCats = async function(uid, email, clubId){
   ov.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.85);z-index:10001;display:flex;align-items:center;justify-content:center;padding:var(--sp-6)';
   ov.innerHTML = `
     <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--sp-8);width:100%;max-width:360px">
-      <div style="font-family:'Bebas Neue',sans-serif;font-size:var(--f-lg);letter-spacing:2px;color:var(--accent);margin-bottom:var(--sp-2)">✏️ EDITAR USUARIO</div>
+      <div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);letter-spacing:2px;color:var(--accent);margin-bottom:var(--sp-2)">✏️ EDITAR USUARIO</div>
       <div style="font-size:var(--f-sm);color:var(--muted);margin-bottom:var(--sp-4)">${email}</div>
       <label for="editUserNombre" style="display:block;font-size:var(--f-micro);color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:700;margin-bottom:var(--sp-2)">Nombre y apellido</label>
       <input id="editUserNombre" type="text" maxlength="40" value="${String(uData.nombre || '').replace(/"/g,'&quot;')}" placeholder="Lucía Pérez"
@@ -11277,7 +11280,7 @@ window._saAbrirAddUser = function(clubId){
 
   overlay2.innerHTML = `
     <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--sp-8);width:100%;max-width:380px">
-      <div style="font-family:'Bebas Neue',sans-serif;font-size:var(--f-lg);letter-spacing:2px;color:var(--accent);margin-bottom:var(--sp-6)">➕ NUEVO USUARIO</div>
+      <div style="font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);letter-spacing:2px;color:var(--accent);margin-bottom:var(--sp-6)">➕ NUEVO USUARIO</div>
 
       <label style="display:block;font-size:var(--f-micro);color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:700;margin-bottom:var(--sp-2)">Nombre y apellido <span style="color:var(--accent);font-weight:400;text-transform:none">(así lo ven en los avisos)</span></label>
       <input id="addUserNombre" type="text" placeholder="Lucía Pérez" maxlength="40"
@@ -11478,7 +11481,7 @@ async function startCoordApp(){
   if(!catBadge){
     catBadge = document.createElement('span'); catBadge.id='catBadge';
     catBadge.style.cssText='background:rgba(var(--accent-rgb),0.15);color:var(--accent);'+
-      'font-family:Bebas Neue,sans-serif;font-size:var(--f-md);letter-spacing:1px;'+
+      'font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-md);letter-spacing:1px;'+
       'padding:var(--sp-1) var(--sp-4);border-radius:var(--r-sm);margin-left:var(--sp-3);';
     document.getElementById('logoutBtn').parentNode.insertBefore(catBadge, document.getElementById('logoutBtn'));
   }
@@ -13092,7 +13095,7 @@ async function startCoordApp(){
                  : esProx ? ['medio','la que viene']
                           : ['','pendiente'];
         return '<div class="crow">'+
-          '<div style="width:34px;font-family:\'Bebas Neue\',sans-serif;font-size:var(--f-lg);color:var(--muted)">F'+f.fecha+'</div>'+
+          '<div style="width:34px;font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:var(--f-lg);color:var(--muted)">F'+f.fecha+'</div>'+
           '<div class="nom">'+(libre ? '<span style="color:var(--muted)">Libre</span>' : esc(f.rival))+
             (libre ? '' : ' <span style="color:var(--muted);font-size:var(--f-sm)">('+
               (f.cond==='L'?'local':'visitante')+')</span>')+'</div>'+
