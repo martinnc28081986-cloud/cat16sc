@@ -1,5 +1,5 @@
 {
-  "updatedAt": "01/12/2026",
+  "updatedAt": "02/12/2026",
   "zona": "lisfi-zona-campeonato-2026",
   "fuente": "https://lisfi.com.ar/desa/zona/?zona=215",
   "clubes": [
@@ -2029,6 +2029,12 @@
           "vs": "V.S Carlos Bco.",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "f": 14,
+          "vs": "La Curva",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "Hernandez": [
@@ -2251,6 +2257,12 @@
           "vs": "ADAFI",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "f": 14,
+          "vs": "Everton",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "Cap.Chica": [
@@ -2912,7 +2924,7 @@
           "f": 10,
           "vs": "Hernandez",
           "gf": 0,
-          "gc": 0
+          "gc": 2
         },
         {
           "f": 11,
@@ -3121,7 +3133,7 @@
         {
           "f": 10,
           "vs": "S.J.Bautista",
-          "gf": 0,
+          "gf": 2,
           "gc": 0
         },
         {
@@ -5227,7 +5239,7 @@
         {
           "f": 11,
           "vs": "ADAFI",
-          "gf": 2,
+          "gf": 3,
           "gc": 2
         },
         {
@@ -5616,7 +5628,7 @@
           "f": 11,
           "vs": "Hernandez",
           "gf": 2,
-          "gc": 2
+          "gc": 3
         },
         {
           "f": 12,
@@ -10803,6 +10815,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 14,
+          "rival": "La Curva",
+          "cond": "V",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "Hernandez": [
@@ -11082,6 +11101,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 14,
+          "rival": "Everton",
+          "cond": "L",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "Cap.Chica": [
@@ -11985,7 +12011,7 @@
           "rival": "Hernandez",
           "cond": "V",
           "gf": 0,
-          "gc": 0
+          "gc": 2
         },
         {
           "fecha": 11,
@@ -12249,7 +12275,7 @@
           "fecha": 10,
           "rival": "S.J.Bautista",
           "cond": "L",
-          "gf": 0,
+          "gf": 2,
           "gc": 0
         },
         {
@@ -15036,7 +15062,7 @@
           "fecha": 11,
           "rival": "ADAFI",
           "cond": "V",
-          "gf": 2,
+          "gf": 3,
           "gc": 2
         },
         {
@@ -15695,7 +15721,7 @@
           "rival": "Hernandez",
           "cond": "L",
           "gf": 2,
-          "gc": 2
+          "gc": 3
         },
         {
           "fecha": 12,
@@ -20296,6 +20322,16 @@
         "pts": 19
       },
       {
+        "eq": "La Curva",
+        "pj": 13,
+        "pg": 7,
+        "pe": 4,
+        "pp": 2,
+        "gf": 25,
+        "gc": 10,
+        "pts": 18
+      },
+      {
         "eq": "Cambaceres",
         "pj": 13,
         "pg": 7,
@@ -20314,16 +20350,6 @@
         "gf": 22,
         "gc": 19,
         "pts": 17
-      },
-      {
-        "eq": "La Curva",
-        "pj": 12,
-        "pg": 6,
-        "pe": 4,
-        "pp": 2,
-        "gf": 23,
-        "gc": 10,
-        "pts": 16
       },
       {
         "eq": "Universitario",
@@ -20367,12 +20393,12 @@
       },
       {
         "eq": "Everton",
-        "pj": 12,
+        "pj": 13,
         "pg": 5,
         "pe": 1,
-        "pp": 6,
+        "pp": 7,
         "gf": 12,
-        "gc": 16,
+        "gc": 18,
         "pts": 11
       },
       {
@@ -20498,6 +20524,16 @@
         "pts": 14
       },
       {
+        "eq": "Hernandez",
+        "pj": 13,
+        "pg": 4,
+        "pe": 4,
+        "pp": 5,
+        "gf": 16,
+        "gc": 18,
+        "pts": 12
+      },
+      {
         "eq": "Talleres B.",
         "pj": 13,
         "pg": 5,
@@ -20506,26 +20542,6 @@
         "gf": 17,
         "gc": 20,
         "pts": 12
-      },
-      {
-        "eq": "Hernandez",
-        "pj": 13,
-        "pg": 3,
-        "pe": 5,
-        "pp": 5,
-        "gf": 14,
-        "gc": 18,
-        "pts": 11
-      },
-      {
-        "eq": "S.J.Bautista",
-        "pj": 12,
-        "pg": 2,
-        "pe": 3,
-        "pp": 7,
-        "gf": 7,
-        "gc": 16,
-        "pts": 7
       },
       {
         "eq": "V.S Carlos Bco.",
@@ -20566,6 +20582,16 @@
         "gf": 6,
         "gc": 25,
         "pts": 7
+      },
+      {
+        "eq": "S.J.Bautista",
+        "pj": 12,
+        "pg": 2,
+        "pe": 2,
+        "pp": 8,
+        "gf": 7,
+        "gc": 18,
+        "pts": 6
       },
       {
         "eq": "Defensa",
@@ -20752,6 +20778,16 @@
         "pts": 20
       },
       {
+        "eq": "Hernandez",
+        "pj": 13,
+        "pg": 10,
+        "pe": 0,
+        "pp": 3,
+        "gf": 31,
+        "gc": 14,
+        "pts": 20
+      },
+      {
         "eq": "S.J.Bautista",
         "pj": 12,
         "pg": 8,
@@ -20759,16 +20795,6 @@
         "pp": 1,
         "gf": 34,
         "gc": 15,
-        "pts": 19
-      },
-      {
-        "eq": "Hernandez",
-        "pj": 13,
-        "pg": 9,
-        "pe": 1,
-        "pp": 3,
-        "gf": 30,
-        "gc": 14,
         "pts": 19
       },
       {
@@ -20865,11 +20891,11 @@
         "eq": "ADAFI",
         "pj": 12,
         "pg": 1,
-        "pe": 2,
-        "pp": 9,
+        "pe": 1,
+        "pp": 10,
         "gf": 8,
-        "gc": 42,
-        "pts": 4
+        "gc": 43,
+        "pts": 3
       },
       {
         "eq": "Defensa",
@@ -21372,23 +21398,23 @@
     },
     {
       "eq": "Everton",
-      "pj": 77,
+      "pj": 78,
       "pg": 40,
       "pe": 11,
-      "pp": 26,
+      "pp": 27,
       "gf": 128,
-      "gc": 92,
+      "gc": 94,
       "pts": 91
     },
     {
       "eq": "Hernandez",
       "pj": 78,
-      "pg": 33,
-      "pe": 20,
+      "pg": 35,
+      "pe": 18,
       "pp": 25,
-      "gf": 137,
+      "gf": 140,
       "gc": 116,
-      "pts": 86
+      "pts": 88
     },
     {
       "eq": "Estud. LH",
@@ -21402,23 +21428,13 @@
     },
     {
       "eq": "La Curva",
-      "pj": 77,
-      "pg": 28,
+      "pj": 78,
+      "pg": 29,
       "pe": 19,
       "pp": 30,
-      "gf": 123,
+      "gf": 125,
       "gc": 107,
-      "pts": 75
-    },
-    {
-      "eq": "S.J.Bautista",
-      "pj": 72,
-      "pg": 28,
-      "pe": 17,
-      "pp": 27,
-      "gf": 103,
-      "gc": 99,
-      "pts": 73
+      "pts": 77
     },
     {
       "eq": "V.S Carlos Bco.",
@@ -21429,6 +21445,16 @@
       "gf": 125,
       "gc": 139,
       "pts": 73
+    },
+    {
+      "eq": "S.J.Bautista",
+      "pj": 72,
+      "pg": 28,
+      "pe": 16,
+      "pp": 28,
+      "gf": 103,
+      "gc": 101,
+      "pts": 72
     },
     {
       "eq": "Sagr. Corazón",
@@ -21474,11 +21500,11 @@
       "eq": "ADAFI",
       "pj": 72,
       "pg": 22,
-      "pe": 15,
-      "pp": 35,
+      "pe": 14,
+      "pp": 36,
       "gf": 123,
-      "gc": 157,
-      "pts": 59
+      "gc": 158,
+      "pts": 58
     },
     {
       "eq": "Defensa",
