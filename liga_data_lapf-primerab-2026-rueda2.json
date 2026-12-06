@@ -1,5 +1,5 @@
 {
-  "updatedAt": "02/12/2026",
+  "updatedAt": "06/12/2026",
   "zona": "lapf-primerab-2026-rueda2",
   "schedule": {
     "1": [
@@ -1104,8 +1104,8 @@
           "fecha": 14,
           "rival": "5 DE MAYO",
           "cond": "V",
-          "gf": 2,
-          "gc": 0
+          "gf": 0,
+          "gc": 1
         }
       ],
       "C. F. RINGUELET": [
@@ -1287,6 +1287,13 @@
           "gc": 1
         },
         {
+          "fecha": 13,
+          "rival": "ROMERENSE",
+          "cond": "V",
+          "gf": 0,
+          "gc": 1
+        },
+        {
           "fecha": 14,
           "rival": "EXPRESO ROJO",
           "cond": "V",
@@ -1390,8 +1397,8 @@
           "fecha": 14,
           "rival": "ARG. JUVENL CLUB",
           "cond": "L",
-          "gf": 0,
-          "gc": 2
+          "gf": 1,
+          "gc": 0
         }
       ],
       "EXPRESO ROJO": [
@@ -1764,6 +1771,13 @@
           "cond": "V",
           "gf": 7,
           "gc": 1
+        },
+        {
+          "fecha": 13,
+          "rival": "VILLA MONTORO",
+          "cond": "L",
+          "gf": 1,
+          "gc": 0
         },
         {
           "fecha": 14,
@@ -10047,23 +10061,23 @@
     "102": [
       {
         "eq": "ROMERENSE",
-        "pts": 29,
-        "pj": 13,
-        "pg": 9,
+        "pts": 32,
+        "pj": 14,
+        "pg": 10,
         "pe": 2,
         "pp": 2,
-        "gf": 35,
+        "gf": 36,
         "gc": 11
       },
       {
-        "eq": "ARG. JUVENL CLUB",
+        "eq": "5 DE MAYO",
         "pts": 28,
         "pj": 14,
         "pg": 8,
         "pe": 4,
         "pp": 2,
-        "gf": 34,
-        "gc": 13
+        "gf": 26,
+        "gc": 8
       },
       {
         "eq": "ASOCIACION IRIS",
@@ -10086,14 +10100,14 @@
         "gc": 16
       },
       {
-        "eq": "5 DE MAYO",
+        "eq": "ARG. JUVENL CLUB",
         "pts": 25,
         "pj": 14,
         "pg": 7,
         "pe": 4,
         "pp": 3,
-        "gf": 25,
-        "gc": 10
+        "gf": 32,
+        "gc": 14
       },
       {
         "eq": "TALLERES F. PROV.",
@@ -10158,12 +10172,12 @@
       {
         "eq": "VILLA MONTORO",
         "pts": 16,
-        "pj": 13,
+        "pj": 14,
         "pg": 4,
         "pe": 4,
-        "pp": 5,
+        "pp": 6,
         "gf": 17,
-        "gc": 20
+        "gc": 21
       },
       {
         "eq": "TRICOLORES",
@@ -11040,6 +11054,6 @@
       "VILLA LENCI",
       "VILLA MONTORO"
     ],
-    "actualizadoEl": "2026-12-02"
+    "actualizadoEl": "2026-12-06"
   }
 }
