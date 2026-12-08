@@ -1,5 +1,5 @@
 {
-  "updatedAt": "07/12/2026",
+  "updatedAt": "08/12/2026",
   "zona": "lapf-primerab-2026-rueda2",
   "schedule": {
     "1": [
@@ -613,6 +613,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "TALLERES F. PROV.",
+          "cond": "V",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "CURUZU CUATIA": [
@@ -713,6 +720,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "ASOCIACION IRIS",
+          "cond": "L",
+          "gf": 4,
+          "gc": 0
         }
       ],
       "ASOCIACION IRIS": [
@@ -813,6 +827,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "CURUZU CUATIA",
+          "cond": "V",
+          "gf": 0,
+          "gc": 4
         }
       ],
       "VILLA LENCI": [
@@ -913,6 +934,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "C. RURAL",
+          "cond": "L",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "C. RURAL": [
@@ -1006,6 +1034,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "VILLA LENCI",
+          "cond": "V",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "ARG. JUVENL CLUB": [
@@ -1106,6 +1141,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "C. F. RINGUELET",
+          "cond": "L",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "C. F. RINGUELET": [
@@ -1199,6 +1241,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "ARG. JUVENL CLUB",
+          "cond": "V",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "VILLA MONTORO": [
@@ -1299,6 +1348,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 5
+        },
+        {
+          "fecha": 15,
+          "rival": "5 DE MAYO",
+          "cond": "L",
+          "gf": 1,
+          "gc": 6
         }
       ],
       "5 DE MAYO": [
@@ -1399,6 +1455,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "VILLA MONTORO",
+          "cond": "V",
+          "gf": 6,
+          "gc": 1
         }
       ],
       "EXPRESO ROJO": [
@@ -1485,6 +1548,13 @@
           "cond": "L",
           "gf": 5,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "ROMERENSE",
+          "cond": "L",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "SAN MARTIN L.H.": [
@@ -1585,6 +1655,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "PORTEÑO",
+          "cond": "V",
+          "gf": 3,
+          "gc": 3
         }
       ],
       "TRICOLORES": [
@@ -1685,6 +1762,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "DEFENSORES DE CITY BELL",
+          "cond": "L",
+          "gf": 5,
+          "gc": 1
         }
       ],
       "ROMERENSE": [
@@ -1785,6 +1869,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "EXPRESO ROJO",
+          "cond": "V",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "PORTEÑO": [
@@ -1885,6 +1976,13 @@
           "cond": "V",
           "gf": 3,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "SAN MARTIN L.H.",
+          "cond": "L",
+          "gf": 3,
+          "gc": 3
         }
       ],
       "DEFENSORES DE CITY BELL": [
@@ -1985,6 +2083,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "TRICOLORES",
+          "cond": "V",
+          "gf": 1,
+          "gc": 5
         }
       ],
       "TALLERES F. PROV.": [
@@ -2085,6 +2190,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "LA PLATA F.C.",
+          "cond": "L",
+          "gf": 0,
+          "gc": 1
         }
       ]
     },
@@ -3887,6 +3999,13 @@
           "cond": "L",
           "gf": 3,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "TALLERES F. PROV.",
+          "cond": "V",
+          "gf": 4,
+          "gc": 1
         }
       ],
       "CURUZU CUATIA": [
@@ -3987,6 +4106,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "ASOCIACION IRIS",
+          "cond": "L",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "ASOCIACION IRIS": [
@@ -4087,6 +4213,13 @@
           "cond": "L",
           "gf": 3,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "CURUZU CUATIA",
+          "cond": "V",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "VILLA LENCI": [
@@ -4187,6 +4320,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "C. RURAL",
+          "cond": "L",
+          "gf": 0,
+          "gc": 3
         }
       ],
       "C. RURAL": [
@@ -4280,6 +4420,13 @@
           "cond": "L",
           "gf": 3,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "VILLA LENCI",
+          "cond": "V",
+          "gf": 3,
+          "gc": 0
         }
       ],
       "ARG. JUVENL CLUB": [
@@ -4371,6 +4518,13 @@
           "fecha": 14,
           "rival": "5 DE MAYO",
           "cond": "V",
+          "gf": 2,
+          "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "C. F. RINGUELET",
+          "cond": "L",
           "gf": 2,
           "gc": 1
         }
@@ -4473,6 +4627,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "ARG. JUVENL CLUB",
+          "cond": "V",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "VILLA MONTORO": [
@@ -4565,6 +4726,13 @@
           "rival": "EXPRESO ROJO",
           "cond": "V",
           "gf": 1,
+          "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "5 DE MAYO",
+          "cond": "L",
+          "gf": 2,
           "gc": 2
         }
       ],
@@ -4666,6 +4834,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "VILLA MONTORO",
+          "cond": "V",
+          "gf": 2,
+          "gc": 2
         }
       ],
       "EXPRESO ROJO": [
@@ -4759,6 +4934,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "ROMERENSE",
+          "cond": "L",
+          "gf": 1,
+          "gc": 3
         }
       ],
       "SAN MARTIN L.H.": [
@@ -4851,6 +5033,13 @@
           "rival": "ROMERENSE",
           "cond": "L",
           "gf": 5,
+          "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "PORTEÑO",
+          "cond": "V",
+          "gf": 2,
           "gc": 1
         }
       ],
@@ -4952,6 +5141,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "DEFENSORES DE CITY BELL",
+          "cond": "L",
+          "gf": 4,
+          "gc": 1
         }
       ],
       "ROMERENSE": [
@@ -5045,6 +5241,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 5
+        },
+        {
+          "fecha": 15,
+          "rival": "EXPRESO ROJO",
+          "cond": "V",
+          "gf": 3,
+          "gc": 1
         }
       ],
       "PORTEÑO": [
@@ -5145,6 +5348,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "SAN MARTIN L.H.",
+          "cond": "L",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "DEFENSORES DE CITY BELL": [
@@ -5245,6 +5455,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "TRICOLORES",
+          "cond": "V",
+          "gf": 1,
+          "gc": 4
         }
       ],
       "TALLERES F. PROV.": [
@@ -5345,6 +5562,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "LA PLATA F.C.",
+          "cond": "L",
+          "gf": 1,
+          "gc": 4
         }
       ]
     },
@@ -5447,6 +5671,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "TALLERES F. PROV.",
+          "cond": "V",
+          "gf": 0,
+          "gc": 3
         }
       ],
       "CURUZU CUATIA": [
@@ -5547,6 +5778,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "ASOCIACION IRIS",
+          "cond": "L",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "ASOCIACION IRIS": [
@@ -5647,6 +5885,13 @@
           "cond": "L",
           "gf": 3,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "CURUZU CUATIA",
+          "cond": "V",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "VILLA LENCI": [
@@ -5747,6 +5992,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "C. RURAL",
+          "cond": "L",
+          "gf": 4,
+          "gc": 1
         }
       ],
       "C. RURAL": [
@@ -5840,6 +6092,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "VILLA LENCI",
+          "cond": "V",
+          "gf": 1,
+          "gc": 4
         }
       ],
       "ARG. JUVENL CLUB": [
@@ -5940,6 +6199,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "C. F. RINGUELET",
+          "cond": "L",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "C. F. RINGUELET": [
@@ -6033,6 +6299,13 @@
           "cond": "L",
           "gf": 0,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "ARG. JUVENL CLUB",
+          "cond": "V",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "VILLA MONTORO": [
@@ -6126,6 +6399,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "5 DE MAYO",
+          "cond": "L",
+          "gf": 1,
+          "gc": 1
         }
       ],
       "5 DE MAYO": [
@@ -6226,6 +6506,13 @@
           "cond": "L",
           "gf": 3,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "VILLA MONTORO",
+          "cond": "V",
+          "gf": 1,
+          "gc": 1
         }
       ],
       "EXPRESO ROJO": [
@@ -6312,6 +6599,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "ROMERENSE",
+          "cond": "L",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "SAN MARTIN L.H.": [
@@ -6412,6 +6706,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "PORTEÑO",
+          "cond": "V",
+          "gf": 0,
+          "gc": 0
         }
       ],
       "TRICOLORES": [
@@ -6512,6 +6813,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "DEFENSORES DE CITY BELL",
+          "cond": "L",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "ROMERENSE": [
@@ -6602,6 +6910,13 @@
         {
           "fecha": 14,
           "rival": "SAN MARTIN L.H.",
+          "cond": "V",
+          "gf": 1,
+          "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "EXPRESO ROJO",
           "cond": "V",
           "gf": 1,
           "gc": 2
@@ -6705,6 +7020,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "SAN MARTIN L.H.",
+          "cond": "L",
+          "gf": 0,
+          "gc": 0
         }
       ],
       "DEFENSORES DE CITY BELL": [
@@ -6803,6 +7125,13 @@
           "fecha": 14,
           "rival": "PORTEÑO",
           "cond": "L",
+          "gf": 0,
+          "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "TRICOLORES",
+          "cond": "V",
           "gf": 0,
           "gc": 1
         }
@@ -6905,6 +7234,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "LA PLATA F.C.",
+          "cond": "L",
+          "gf": 3,
+          "gc": 0
         }
       ]
     },
@@ -7007,6 +7343,13 @@
           "cond": "L",
           "gf": 4,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "TALLERES F. PROV.",
+          "cond": "V",
+          "gf": 2,
+          "gc": 2
         }
       ],
       "CURUZU CUATIA": [
@@ -7107,6 +7450,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "ASOCIACION IRIS",
+          "cond": "L",
+          "gf": 1,
+          "gc": 5
         }
       ],
       "ASOCIACION IRIS": [
@@ -7207,6 +7557,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "CURUZU CUATIA",
+          "cond": "V",
+          "gf": 5,
+          "gc": 1
         }
       ],
       "VILLA LENCI": [
@@ -7307,6 +7664,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "C. RURAL",
+          "cond": "L",
+          "gf": 1,
+          "gc": 3
         }
       ],
       "C. RURAL": [
@@ -7406,6 +7770,13 @@
           "rival": "CURUZU CUATIA",
           "cond": "L",
           "gf": 2,
+          "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "VILLA LENCI",
+          "cond": "V",
+          "gf": 3,
           "gc": 1
         }
       ],
@@ -7507,6 +7878,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "C. F. RINGUELET",
+          "cond": "L",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "C. F. RINGUELET": [
@@ -7600,6 +7978,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "ARG. JUVENL CLUB",
+          "cond": "V",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "VILLA MONTORO": [
@@ -7693,6 +8078,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "5 DE MAYO",
+          "cond": "L",
+          "gf": 0,
+          "gc": 1
         }
       ],
       "5 DE MAYO": [
@@ -7793,6 +8185,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "VILLA MONTORO",
+          "cond": "V",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "EXPRESO ROJO": [
@@ -7886,6 +8285,13 @@
           "cond": "L",
           "gf": 3,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "ROMERENSE",
+          "cond": "L",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "SAN MARTIN L.H.": [
@@ -7986,6 +8392,13 @@
           "cond": "L",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "PORTEÑO",
+          "cond": "V",
+          "gf": 1,
+          "gc": 1
         }
       ],
       "TRICOLORES": [
@@ -8086,6 +8499,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 4
+        },
+        {
+          "fecha": 15,
+          "rival": "DEFENSORES DE CITY BELL",
+          "cond": "L",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "ROMERENSE": [
@@ -8179,6 +8599,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "EXPRESO ROJO",
+          "cond": "V",
+          "gf": 2,
+          "gc": 1
         }
       ],
       "PORTEÑO": [
@@ -8279,6 +8706,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "SAN MARTIN L.H.",
+          "cond": "L",
+          "gf": 1,
+          "gc": 1
         }
       ],
       "DEFENSORES DE CITY BELL": [
@@ -8379,6 +8813,13 @@
           "cond": "L",
           "gf": 0,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "TRICOLORES",
+          "cond": "V",
+          "gf": 1,
+          "gc": 2
         }
       ],
       "TALLERES F. PROV.": [
@@ -8479,6 +8920,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "LA PLATA F.C.",
+          "cond": "L",
+          "gf": 2,
+          "gc": 2
         }
       ]
     },
@@ -8581,6 +9029,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "TALLERES F. PROV.",
+          "cond": "V",
+          "gf": 0,
+          "gc": 0
         }
       ],
       "CURUZU CUATIA": [
@@ -8681,6 +9136,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "ASOCIACION IRIS",
+          "cond": "L",
+          "gf": 0,
+          "gc": 3
         }
       ],
       "ASOCIACION IRIS": [
@@ -8781,6 +9243,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "CURUZU CUATIA",
+          "cond": "V",
+          "gf": 3,
+          "gc": 0
         }
       ],
       "VILLA LENCI": [
@@ -8880,6 +9349,13 @@
           "rival": "C. F. RINGUELET",
           "cond": "V",
           "gf": 1,
+          "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "C. RURAL",
+          "cond": "L",
+          "gf": 0,
           "gc": 1
         }
       ],
@@ -8981,6 +9457,13 @@
           "cond": "L",
           "gf": 0,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "VILLA LENCI",
+          "cond": "V",
+          "gf": 1,
+          "gc": 0
         }
       ],
       "ARG. JUVENL CLUB": [
@@ -9081,6 +9564,13 @@
           "cond": "V",
           "gf": 3,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "C. F. RINGUELET",
+          "cond": "L",
+          "gf": 0,
+          "gc": 0
         }
       ],
       "C. F. RINGUELET": [
@@ -9174,6 +9664,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "ARG. JUVENL CLUB",
+          "cond": "V",
+          "gf": 0,
+          "gc": 0
         }
       ],
       "VILLA MONTORO": [
@@ -9265,6 +9762,13 @@
           "fecha": 14,
           "rival": "EXPRESO ROJO",
           "cond": "V",
+          "gf": 2,
+          "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "5 DE MAYO",
+          "cond": "L",
           "gf": 2,
           "gc": 0
         }
@@ -9367,6 +9871,13 @@
           "cond": "L",
           "gf": 0,
           "gc": 3
+        },
+        {
+          "fecha": 15,
+          "rival": "VILLA MONTORO",
+          "cond": "V",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "EXPRESO ROJO": [
@@ -9457,6 +9968,13 @@
         {
           "fecha": 14,
           "rival": "VILLA MONTORO",
+          "cond": "L",
+          "gf": 0,
+          "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "ROMERENSE",
           "cond": "L",
           "gf": 0,
           "gc": 2
@@ -9560,6 +10078,13 @@
           "cond": "L",
           "gf": 1,
           "gc": 2
+        },
+        {
+          "fecha": 15,
+          "rival": "PORTEÑO",
+          "cond": "V",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "TRICOLORES": [
@@ -9653,6 +10178,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "DEFENSORES DE CITY BELL",
+          "cond": "L",
+          "gf": 4,
+          "gc": 0
         }
       ],
       "ROMERENSE": [
@@ -9753,6 +10285,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "EXPRESO ROJO",
+          "cond": "V",
+          "gf": 2,
+          "gc": 0
         }
       ],
       "PORTEÑO": [
@@ -9853,6 +10392,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 0
+        },
+        {
+          "fecha": 15,
+          "rival": "SAN MARTIN L.H.",
+          "cond": "L",
+          "gf": 0,
+          "gc": 2
         }
       ],
       "DEFENSORES DE CITY BELL": [
@@ -9953,6 +10499,13 @@
           "cond": "L",
           "gf": 0,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "TRICOLORES",
+          "cond": "V",
+          "gf": 0,
+          "gc": 4
         }
       ],
       "TALLERES F. PROV.": [
@@ -10053,6 +10606,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 15,
+          "rival": "LA PLATA F.C.",
+          "cond": "L",
+          "gf": 0,
+          "gc": 0
         }
       ]
     }
@@ -10061,163 +10621,163 @@
     "102": [
       {
         "eq": "ROMERENSE",
-        "pts": 32,
-        "pj": 14,
-        "pg": 10,
+        "pts": 35,
+        "pj": 15,
+        "pg": 11,
         "pe": 2,
         "pp": 2,
-        "gf": 36,
+        "gf": 37,
         "gc": 11
       },
       {
         "eq": "5 DE MAYO",
-        "pts": 28,
-        "pj": 14,
-        "pg": 8,
+        "pts": 31,
+        "pj": 15,
+        "pg": 9,
         "pe": 4,
         "pp": 2,
-        "gf": 26,
-        "gc": 8
+        "gf": 32,
+        "gc": 9
+      },
+      {
+        "eq": "ARG. JUVENL CLUB",
+        "pts": 28,
+        "pj": 15,
+        "pg": 8,
+        "pe": 4,
+        "pp": 3,
+        "gf": 34,
+        "gc": 15
       },
       {
         "eq": "ASOCIACION IRIS",
         "pts": 28,
-        "pj": 14,
+        "pj": 15,
         "pg": 8,
-        "pe": 4,
-        "pp": 2,
-        "gf": 24,
-        "gc": 15
-      },
-      {
-        "eq": "PORTEÑO",
-        "pts": 26,
-        "pj": 14,
-        "pg": 8,
-        "pe": 2,
-        "pp": 4,
-        "gf": 19,
-        "gc": 16
-      },
-      {
-        "eq": "ARG. JUVENL CLUB",
-        "pts": 25,
-        "pj": 14,
-        "pg": 7,
         "pe": 4,
         "pp": 3,
-        "gf": 32,
-        "gc": 14
-      },
-      {
-        "eq": "TALLERES F. PROV.",
-        "pts": 24,
-        "pj": 14,
-        "pg": 7,
-        "pe": 3,
-        "pp": 4,
-        "gf": 29,
+        "gf": 24,
         "gc": 19
       },
       {
         "eq": "CURUZU CUATIA",
-        "pts": 24,
-        "pj": 14,
-        "pg": 7,
+        "pts": 27,
+        "pj": 15,
+        "pg": 8,
         "pe": 3,
         "pp": 4,
-        "gf": 26,
+        "gf": 30,
         "gc": 23
       },
       {
-        "eq": "C. F. RINGUELET",
-        "pts": 22,
-        "pj": 13,
-        "pg": 5,
-        "pe": 7,
-        "pp": 1,
-        "gf": 25,
-        "gc": 10
+        "eq": "PORTEÑO",
+        "pts": 27,
+        "pj": 15,
+        "pg": 8,
+        "pe": 3,
+        "pp": 4,
+        "gf": 22,
+        "gc": 19
       },
       {
-        "eq": "SAN MARTIN L.H.",
-        "pts": 21,
-        "pj": 14,
-        "pg": 6,
+        "eq": "TALLERES F. PROV.",
+        "pts": 24,
+        "pj": 15,
+        "pg": 7,
         "pe": 3,
         "pp": 5,
-        "gf": 24,
+        "gf": 29,
         "gc": 20
       },
       {
         "eq": "LA PLATA F.C.",
-        "pts": 20,
-        "pj": 14,
-        "pg": 5,
+        "pts": 23,
+        "pj": 15,
+        "pg": 6,
         "pe": 5,
         "pp": 4,
-        "gf": 23,
+        "gf": 24,
         "gc": 21
+      },
+      {
+        "eq": "C. F. RINGUELET",
+        "pts": 22,
+        "pj": 14,
+        "pg": 5,
+        "pe": 7,
+        "pp": 2,
+        "gf": 26,
+        "gc": 12
+      },
+      {
+        "eq": "SAN MARTIN L.H.",
+        "pts": 22,
+        "pj": 15,
+        "pg": 6,
+        "pe": 4,
+        "pp": 5,
+        "gf": 27,
+        "gc": 23
       },
       {
         "eq": "EXPRESO ROJO",
         "pts": 16,
-        "pj": 12,
+        "pj": 13,
         "pg": 4,
         "pe": 4,
-        "pp": 4,
+        "pp": 5,
         "gf": 16,
-        "gc": 12
+        "gc": 13
       },
       {
         "eq": "VILLA MONTORO",
         "pts": 16,
-        "pj": 14,
+        "pj": 15,
         "pg": 4,
         "pe": 4,
-        "pp": 6,
-        "gf": 17,
-        "gc": 21
+        "pp": 7,
+        "gf": 18,
+        "gc": 27
       },
       {
         "eq": "TRICOLORES",
-        "pts": 7,
-        "pj": 14,
-        "pg": 1,
+        "pts": 10,
+        "pj": 15,
+        "pg": 2,
         "pe": 4,
         "pp": 9,
-        "gf": 12,
-        "gc": 23
+        "gf": 17,
+        "gc": 24
       },
       {
         "eq": "VILLA LENCI",
-        "pts": 7,
-        "pj": 14,
-        "pg": 2,
+        "pts": 10,
+        "pj": 15,
+        "pg": 3,
         "pe": 1,
         "pp": 11,
-        "gf": 15,
+        "gf": 16,
         "gc": 39
       },
       {
         "eq": "C. RURAL",
         "pts": 6,
-        "pj": 13,
+        "pj": 14,
         "pg": 1,
         "pe": 3,
-        "pp": 9,
+        "pp": 10,
         "gf": 10,
-        "gc": 39
+        "gc": 40
       },
       {
         "eq": "DEFENSORES DE CITY BELL",
         "pts": 1,
-        "pj": 14,
+        "pj": 15,
         "pg": 0,
         "pe": 1,
-        "pp": 13,
-        "gf": 14,
-        "gc": 57
+        "pp": 14,
+        "gf": 15,
+        "gc": 62
       }
     ],
     "101": [
@@ -10384,293 +10944,293 @@
     ],
     "103": [
       {
+        "eq": "SAN MARTIN L.H.",
+        "pts": 30,
+        "pj": 14,
+        "pg": 8,
+        "pe": 6,
+        "pp": 0,
+        "gf": 24,
+        "gc": 7
+      },
+      {
         "eq": "C. F. RINGUELET",
+        "pts": 28,
+        "pj": 15,
+        "pg": 8,
+        "pe": 4,
+        "pp": 3,
+        "gf": 27,
+        "gc": 13
+      },
+      {
+        "eq": "ARG. JUVENL CLUB",
         "pts": 28,
         "pj": 14,
         "pg": 8,
         "pe": 4,
         "pp": 2,
-        "gf": 26,
-        "gc": 11
-      },
-      {
-        "eq": "SAN MARTIN L.H.",
-        "pts": 27,
-        "pj": 13,
-        "pg": 7,
-        "pe": 6,
-        "pp": 0,
-        "gf": 22,
-        "gc": 6
-      },
-      {
-        "eq": "ARG. JUVENL CLUB",
-        "pts": 25,
-        "pj": 13,
-        "pg": 7,
-        "pe": 4,
-        "pp": 2,
-        "gf": 19,
-        "gc": 8
-      },
-      {
-        "eq": "5 DE MAYO",
-        "pts": 24,
-        "pj": 14,
-        "pg": 7,
-        "pe": 3,
-        "pp": 4,
-        "gf": 19,
-        "gc": 12
+        "gf": 21,
+        "gc": 9
       },
       {
         "eq": "ASOCIACION IRIS",
-        "pts": 24,
-        "pj": 14,
-        "pg": 7,
+        "pts": 27,
+        "pj": 15,
+        "pg": 8,
         "pe": 3,
         "pp": 4,
-        "gf": 17,
+        "gf": 19,
         "gc": 14
       },
       {
         "eq": "LA PLATA F.C.",
-        "pts": 23,
-        "pj": 14,
-        "pg": 6,
+        "pts": 26,
+        "pj": 15,
+        "pg": 7,
         "pe": 5,
         "pp": 3,
-        "gf": 13,
-        "gc": 12
+        "gf": 17,
+        "gc": 13
+      },
+      {
+        "eq": "5 DE MAYO",
+        "pts": 25,
+        "pj": 15,
+        "pg": 7,
+        "pe": 4,
+        "pp": 4,
+        "gf": 21,
+        "gc": 14
+      },
+      {
+        "eq": "TRICOLORES",
+        "pts": 21,
+        "pj": 15,
+        "pg": 6,
+        "pe": 3,
+        "pp": 6,
+        "gf": 14,
+        "gc": 13
       },
       {
         "eq": "PORTEÑO",
         "pts": 20,
-        "pj": 14,
+        "pj": 15,
         "pg": 5,
         "pe": 5,
-        "pp": 4,
-        "gf": 19,
-        "gc": 20
+        "pp": 5,
+        "gf": 20,
+        "gc": 22
       },
       {
-        "eq": "VILLA LENCI",
+        "eq": "C. RURAL",
         "pts": 19,
         "pj": 14,
         "pg": 4,
         "pe": 7,
         "pp": 3,
-        "gf": 23,
-        "gc": 16
-      },
-      {
-        "eq": "TRICOLORES",
-        "pts": 18,
-        "pj": 14,
-        "pg": 5,
-        "pe": 3,
-        "pp": 6,
-        "gf": 10,
-        "gc": 12
-      },
-      {
-        "eq": "C. RURAL",
-        "pts": 16,
-        "pj": 13,
-        "pg": 3,
-        "pe": 7,
-        "pp": 3,
-        "gf": 12,
+        "gf": 15,
         "gc": 11
       },
       {
+        "eq": "VILLA LENCI",
+        "pts": 19,
+        "pj": 15,
+        "pg": 4,
+        "pe": 7,
+        "pp": 4,
+        "gf": 23,
+        "gc": 19
+      },
+      {
         "eq": "TALLERES F. PROV.",
         "pts": 16,
-        "pj": 14,
+        "pj": 15,
         "pg": 4,
         "pe": 4,
-        "pp": 6,
-        "gf": 13,
-        "gc": 17
-      },
-      {
-        "eq": "CURUZU CUATIA",
-        "pts": 13,
-        "pj": 14,
-        "pg": 3,
-        "pe": 4,
         "pp": 7,
-        "gf": 12,
-        "gc": 18
-      },
-      {
-        "eq": "VILLA MONTORO",
-        "pts": 13,
-        "pj": 13,
-        "pg": 3,
-        "pe": 4,
-        "pp": 6,
-        "gf": 11,
-        "gc": 18
+        "gf": 14,
+        "gc": 21
       },
       {
         "eq": "ROMERENSE",
-        "pts": 12,
-        "pj": 13,
-        "pg": 3,
-        "pe": 3,
-        "pp": 7,
-        "gf": 20,
-        "gc": 25
-      },
-      {
-        "eq": "EXPRESO ROJO",
-        "pts": 7,
-        "pj": 13,
-        "pg": 1,
-        "pe": 4,
-        "pp": 8,
-        "gf": 13,
-        "gc": 24
-      },
-      {
-        "eq": "DEFENSORES DE CITY BELL",
-        "pts": 7,
-        "pj": 14,
-        "pg": 1,
-        "pe": 4,
-        "pp": 9,
-        "gf": 10,
-        "gc": 35
-      }
-    ],
-    "104": [
-      {
-        "eq": "VILLA MONTORO",
-        "pts": 35,
-        "pj": 13,
-        "pg": 11,
-        "pe": 2,
-        "pp": 0,
-        "gf": 34,
-        "gc": 10
-      },
-      {
-        "eq": "SAN MARTIN L.H.",
-        "pts": 29,
-        "pj": 14,
-        "pg": 9,
-        "pe": 2,
-        "pp": 3,
-        "gf": 21,
-        "gc": 12
-      },
-      {
-        "eq": "ASOCIACION IRIS",
-        "pts": 27,
-        "pj": 14,
-        "pg": 8,
-        "pe": 3,
-        "pp": 3,
-        "gf": 24,
-        "gc": 8
-      },
-      {
-        "eq": "TALLERES F. PROV.",
-        "pts": 27,
-        "pj": 14,
-        "pg": 8,
-        "pe": 3,
-        "pp": 3,
-        "gf": 27,
-        "gc": 15
-      },
-      {
-        "eq": "TRICOLORES",
-        "pts": 26,
-        "pj": 14,
-        "pg": 7,
-        "pe": 5,
-        "pp": 2,
-        "gf": 22,
-        "gc": 14
-      },
-      {
-        "eq": "LA PLATA F.C.",
-        "pts": 24,
-        "pj": 14,
-        "pg": 7,
-        "pe": 3,
-        "pp": 4,
-        "gf": 24,
-        "gc": 13
-      },
-      {
-        "eq": "ROMERENSE",
-        "pts": 23,
-        "pj": 13,
-        "pg": 7,
-        "pe": 2,
-        "pp": 4,
-        "gf": 22,
-        "gc": 15
-      },
-      {
-        "eq": "5 DE MAYO",
-        "pts": 20,
-        "pj": 14,
-        "pg": 5,
-        "pe": 5,
-        "pp": 4,
-        "gf": 17,
-        "gc": 14
-      },
-      {
-        "eq": "VILLA LENCI",
-        "pts": 20,
-        "pj": 14,
-        "pg": 6,
-        "pe": 2,
-        "pp": 6,
-        "gf": 23,
-        "gc": 20
-      },
-      {
-        "eq": "ARG. JUVENL CLUB",
         "pts": 15,
         "pj": 14,
         "pg": 4,
         "pe": 3,
         "pp": 7,
-        "gf": 13,
-        "gc": 18
+        "gf": 23,
+        "gc": 26
       },
       {
-        "eq": "EXPRESO ROJO",
+        "eq": "VILLA MONTORO",
         "pts": 14,
-        "pj": 12,
+        "pj": 14,
         "pg": 3,
         "pe": 5,
-        "pp": 4,
-        "gf": 14,
-        "gc": 14
+        "pp": 6,
+        "gf": 13,
+        "gc": 20
       },
       {
         "eq": "CURUZU CUATIA",
         "pts": 13,
+        "pj": 15,
+        "pg": 3,
+        "pe": 4,
+        "pp": 8,
+        "gf": 12,
+        "gc": 20
+      },
+      {
+        "eq": "EXPRESO ROJO",
+        "pts": 7,
         "pj": 14,
-        "pg": 2,
-        "pe": 7,
-        "pp": 5,
-        "gf": 10,
+        "pg": 1,
+        "pe": 4,
+        "pp": 9,
+        "gf": 14,
+        "gc": 27
+      },
+      {
+        "eq": "DEFENSORES DE CITY BELL",
+        "pts": 7,
+        "pj": 15,
+        "pg": 1,
+        "pe": 4,
+        "pp": 10,
+        "gf": 11,
+        "gc": 39
+      }
+    ],
+    "104": [
+      {
+        "eq": "VILLA MONTORO",
+        "pts": 36,
+        "pj": 14,
+        "pg": 11,
+        "pe": 3,
+        "pp": 0,
+        "gf": 35,
+        "gc": 11
+      },
+      {
+        "eq": "TALLERES F. PROV.",
+        "pts": 30,
+        "pj": 15,
+        "pg": 9,
+        "pe": 3,
+        "pp": 3,
+        "gf": 30,
+        "gc": 15
+      },
+      {
+        "eq": "SAN MARTIN L.H.",
+        "pts": 30,
+        "pj": 15,
+        "pg": 9,
+        "pe": 3,
+        "pp": 3,
+        "gf": 21,
+        "gc": 12
+      },
+      {
+        "eq": "TRICOLORES",
+        "pts": 29,
+        "pj": 15,
+        "pg": 8,
+        "pe": 5,
+        "pp": 2,
+        "gf": 23,
         "gc": 14
       },
       {
-        "eq": "PORTEÑO",
-        "pts": 12,
-        "pj": 14,
-        "pg": 3,
+        "eq": "ASOCIACION IRIS",
+        "pts": 27,
+        "pj": 15,
+        "pg": 8,
         "pe": 3,
+        "pp": 4,
+        "gf": 25,
+        "gc": 10
+      },
+      {
+        "eq": "LA PLATA F.C.",
+        "pts": 24,
+        "pj": 15,
+        "pg": 7,
+        "pe": 3,
+        "pp": 5,
+        "gf": 24,
+        "gc": 16
+      },
+      {
+        "eq": "ROMERENSE",
+        "pts": 23,
+        "pj": 14,
+        "pg": 7,
+        "pe": 2,
+        "pp": 5,
+        "gf": 23,
+        "gc": 17
+      },
+      {
+        "eq": "VILLA LENCI",
+        "pts": 23,
+        "pj": 15,
+        "pg": 7,
+        "pe": 2,
+        "pp": 6,
+        "gf": 27,
+        "gc": 21
+      },
+      {
+        "eq": "5 DE MAYO",
+        "pts": 21,
+        "pj": 15,
+        "pg": 5,
+        "pe": 6,
+        "pp": 4,
+        "gf": 18,
+        "gc": 15
+      },
+      {
+        "eq": "ARG. JUVENL CLUB",
+        "pts": 18,
+        "pj": 15,
+        "pg": 5,
+        "pe": 3,
+        "pp": 7,
+        "gf": 14,
+        "gc": 18
+      },
+      {
+        "eq": "EXPRESO ROJO",
+        "pts": 17,
+        "pj": 13,
+        "pg": 4,
+        "pe": 5,
+        "pp": 4,
+        "gf": 16,
+        "gc": 15
+      },
+      {
+        "eq": "CURUZU CUATIA",
+        "pts": 16,
+        "pj": 15,
+        "pg": 3,
+        "pe": 7,
+        "pp": 5,
+        "gf": 12,
+        "gc": 15
+      },
+      {
+        "eq": "PORTEÑO",
+        "pts": 13,
+        "pj": 15,
+        "pg": 3,
+        "pe": 4,
         "pp": 8,
         "gf": 6,
         "gc": 20
@@ -10678,356 +11238,356 @@
       {
         "eq": "C. F. RINGUELET",
         "pts": 9,
-        "pj": 13,
+        "pj": 14,
         "pg": 2,
         "pe": 3,
-        "pp": 8,
+        "pp": 9,
         "gf": 16,
-        "gc": 26
+        "gc": 27
       },
       {
         "eq": "C. RURAL",
         "pts": 8,
-        "pj": 13,
+        "pj": 14,
         "pg": 2,
         "pe": 2,
-        "pp": 9,
-        "gf": 13,
-        "gc": 25
+        "pp": 10,
+        "gf": 14,
+        "gc": 29
       },
       {
         "eq": "DEFENSORES DE CITY BELL",
         "pts": 0,
-        "pj": 14,
+        "pj": 15,
         "pg": 0,
         "pe": 0,
-        "pp": 14,
+        "pp": 15,
         "gf": 4,
-        "gc": 52
+        "gc": 53
       }
     ],
     "105": [
       {
         "eq": "5 DE MAYO",
-        "pts": 34,
-        "pj": 14,
-        "pg": 10,
+        "pts": 37,
+        "pj": 15,
+        "pg": 11,
         "pe": 4,
         "pp": 0,
-        "gf": 25,
+        "gf": 26,
         "gc": 7
       },
       {
         "eq": "ARG. JUVENL CLUB",
-        "pts": 32,
-        "pj": 14,
-        "pg": 9,
+        "pts": 35,
+        "pj": 15,
+        "pg": 10,
         "pe": 5,
         "pp": 0,
-        "gf": 21,
+        "gf": 22,
         "gc": 6
       },
       {
         "eq": "ASOCIACION IRIS",
-        "pts": 31,
-        "pj": 14,
-        "pg": 9,
+        "pts": 34,
+        "pj": 15,
+        "pg": 10,
         "pe": 4,
         "pp": 1,
-        "gf": 23,
-        "gc": 6
+        "gf": 28,
+        "gc": 7
       },
       {
         "eq": "ROMERENSE",
-        "pts": 24,
-        "pj": 13,
-        "pg": 7,
+        "pts": 27,
+        "pj": 14,
+        "pg": 8,
         "pe": 3,
         "pp": 3,
-        "gf": 31,
-        "gc": 13
+        "gf": 33,
+        "gc": 14
       },
       {
         "eq": "EXPRESO ROJO",
         "pts": 24,
-        "pj": 13,
+        "pj": 14,
         "pg": 7,
         "pe": 3,
-        "pp": 3,
-        "gf": 24,
-        "gc": 12
+        "pp": 4,
+        "gf": 25,
+        "gc": 14
       },
       {
         "eq": "PORTEÑO",
-        "pts": 23,
-        "pj": 14,
+        "pts": 24,
+        "pj": 15,
         "pg": 6,
-        "pe": 5,
+        "pe": 6,
+        "pp": 3,
+        "gf": 15,
+        "gc": 12
+      },
+      {
+        "eq": "LA PLATA F.C.",
+        "pts": 22,
+        "pj": 15,
+        "pg": 5,
+        "pe": 7,
+        "pp": 3,
+        "gf": 29,
+        "gc": 18
+      },
+      {
+        "eq": "TALLERES F. PROV.",
+        "pts": 22,
+        "pj": 15,
+        "pg": 6,
+        "pe": 4,
+        "pp": 5,
+        "gf": 21,
+        "gc": 16
+      },
+      {
+        "eq": "SAN MARTIN L.H.",
+        "pts": 22,
+        "pj": 15,
+        "pg": 5,
+        "pe": 7,
         "pp": 3,
         "gf": 14,
         "gc": 11
       },
       {
-        "eq": "LA PLATA F.C.",
-        "pts": 21,
-        "pj": 14,
-        "pg": 5,
-        "pe": 6,
-        "pp": 3,
-        "gf": 27,
-        "gc": 16
-      },
-      {
-        "eq": "TALLERES F. PROV.",
-        "pts": 21,
-        "pj": 14,
-        "pg": 6,
-        "pe": 3,
-        "pp": 5,
-        "gf": 19,
-        "gc": 14
-      },
-      {
-        "eq": "SAN MARTIN L.H.",
-        "pts": 21,
-        "pj": 14,
-        "pg": 5,
-        "pe": 6,
-        "pp": 3,
-        "gf": 13,
-        "gc": 10
-      },
-      {
         "eq": "C. RURAL",
-        "pts": 17,
-        "pj": 14,
-        "pg": 4,
+        "pts": 20,
+        "pj": 15,
+        "pg": 5,
         "pe": 5,
         "pp": 5,
-        "gf": 17,
-        "gc": 16
+        "gf": 20,
+        "gc": 17
+      },
+      {
+        "eq": "TRICOLORES",
+        "pts": 14,
+        "pj": 15,
+        "pg": 4,
+        "pe": 2,
+        "pp": 9,
+        "gf": 13,
+        "gc": 23
       },
       {
         "eq": "C. F. RINGUELET",
         "pts": 13,
-        "pj": 13,
-        "pg": 3,
-        "pe": 4,
-        "pp": 6,
-        "gf": 13,
-        "gc": 18
-      },
-      {
-        "eq": "TRICOLORES",
-        "pts": 11,
         "pj": 14,
         "pg": 3,
-        "pe": 2,
-        "pp": 9,
-        "gf": 11,
-        "gc": 22
+        "pe": 4,
+        "pp": 7,
+        "gf": 13,
+        "gc": 19
       },
       {
         "eq": "VILLA LENCI",
         "pts": 11,
-        "pj": 14,
+        "pj": 15,
         "pg": 3,
         "pe": 2,
-        "pp": 9,
-        "gf": 11,
-        "gc": 24
+        "pp": 10,
+        "gf": 12,
+        "gc": 27
       },
       {
         "eq": "VILLA MONTORO",
         "pts": 7,
-        "pj": 13,
+        "pj": 14,
         "pg": 1,
         "pe": 4,
-        "pp": 8,
+        "pp": 9,
         "gf": 5,
-        "gc": 21
+        "gc": 22
       },
       {
         "eq": "DEFENSORES DE CITY BELL",
         "pts": 6,
-        "pj": 14,
+        "pj": 15,
         "pg": 2,
         "pe": 0,
-        "pp": 12,
-        "gf": 9,
-        "gc": 38
+        "pp": 13,
+        "gf": 10,
+        "gc": 40
       },
       {
         "eq": "CURUZU CUATIA",
         "pts": 5,
-        "pj": 14,
+        "pj": 15,
         "pg": 1,
         "pe": 2,
-        "pp": 11,
-        "gf": 8,
-        "gc": 37
+        "pp": 12,
+        "gf": 9,
+        "gc": 42
       }
     ],
     "106": [
       {
         "eq": "ARG. JUVENL CLUB",
-        "pts": 34,
-        "pj": 14,
+        "pts": 35,
+        "pj": 15,
         "pg": 10,
-        "pe": 4,
+        "pe": 5,
         "pp": 0,
         "gf": 21,
         "gc": 0
       },
       {
         "eq": "ROMERENSE",
-        "pts": 27,
-        "pj": 14,
-        "pg": 7,
+        "pts": 30,
+        "pj": 15,
+        "pg": 8,
         "pe": 6,
         "pp": 1,
-        "gf": 10,
+        "gf": 12,
         "gc": 2
       },
       {
         "eq": "ASOCIACION IRIS",
-        "pts": 24,
-        "pj": 14,
-        "pg": 6,
+        "pts": 27,
+        "pj": 15,
+        "pg": 7,
         "pe": 6,
         "pp": 2,
-        "gf": 11,
+        "gf": 14,
         "gc": 5
       },
       {
         "eq": "SAN MARTIN L.H.",
-        "pts": 20,
-        "pj": 14,
-        "pg": 4,
+        "pts": 23,
+        "pj": 15,
+        "pg": 5,
         "pe": 8,
         "pp": 2,
-        "gf": 9,
+        "gf": 11,
         "gc": 7
+      },
+      {
+        "eq": "VILLA MONTORO",
+        "pts": 22,
+        "pj": 14,
+        "pg": 5,
+        "pe": 7,
+        "pp": 2,
+        "gf": 12,
+        "gc": 3
+      },
+      {
+        "eq": "TRICOLORES",
+        "pts": 20,
+        "pj": 14,
+        "pg": 5,
+        "pe": 5,
+        "pp": 4,
+        "gf": 11,
+        "gc": 8
       },
       {
         "eq": "PORTEÑO",
         "pts": 20,
-        "pj": 14,
+        "pj": 15,
         "pg": 4,
         "pe": 8,
-        "pp": 2,
+        "pp": 3,
         "gf": 6,
-        "gc": 6
-      },
-      {
-        "eq": "VILLA MONTORO",
-        "pts": 19,
-        "pj": 13,
-        "pg": 4,
-        "pe": 7,
-        "pp": 2,
-        "gf": 10,
-        "gc": 3
+        "gc": 8
       },
       {
         "eq": "LA PLATA F.C.",
-        "pts": 18,
-        "pj": 14,
+        "pts": 19,
+        "pj": 15,
         "pg": 4,
-        "pe": 6,
+        "pe": 7,
         "pp": 4,
         "gf": 8,
         "gc": 9
       },
       {
-        "eq": "TRICOLORES",
-        "pts": 17,
-        "pj": 13,
-        "pg": 4,
-        "pe": 5,
-        "pp": 4,
-        "gf": 7,
-        "gc": 8
-      },
-      {
         "eq": "TALLERES F. PROV.",
-        "pts": 16,
-        "pj": 14,
+        "pts": 17,
+        "pj": 15,
         "pg": 3,
-        "pe": 7,
+        "pe": 8,
         "pp": 4,
         "gf": 8,
         "gc": 6
       },
       {
-        "eq": "CURUZU CUATIA",
-        "pts": 16,
-        "pj": 14,
-        "pg": 3,
-        "pe": 7,
-        "pp": 4,
-        "gf": 9,
-        "gc": 9
-      },
-      {
-        "eq": "VILLA LENCI",
-        "pts": 16,
-        "pj": 14,
-        "pg": 4,
-        "pe": 4,
-        "pp": 6,
-        "gf": 7,
-        "gc": 8
-      },
-      {
         "eq": "C. F. RINGUELET",
-        "pts": 15,
-        "pj": 13,
+        "pts": 16,
+        "pj": 14,
         "pg": 2,
-        "pe": 9,
+        "pe": 10,
         "pp": 2,
         "gf": 7,
         "gc": 7
       },
       {
+        "eq": "VILLA LENCI",
+        "pts": 16,
+        "pj": 15,
+        "pg": 4,
+        "pe": 4,
+        "pp": 7,
+        "gf": 7,
+        "gc": 9
+      },
+      {
+        "eq": "CURUZU CUATIA",
+        "pts": 16,
+        "pj": 15,
+        "pg": 3,
+        "pe": 7,
+        "pp": 5,
+        "gf": 9,
+        "gc": 12
+      },
+      {
         "eq": "C. RURAL",
-        "pts": 12,
-        "pj": 14,
-        "pg": 1,
+        "pts": 15,
+        "pj": 15,
+        "pg": 2,
         "pe": 9,
         "pp": 4,
-        "gf": 3,
+        "gf": 4,
         "gc": 7
       },
       {
         "eq": "5 DE MAYO",
         "pts": 9,
-        "pj": 14,
+        "pj": 15,
         "pg": 1,
         "pe": 6,
-        "pp": 7,
+        "pp": 8,
         "gf": 1,
-        "gc": 10
+        "gc": 12
       },
       {
         "eq": "EXPRESO ROJO",
         "pts": 9,
-        "pj": 13,
+        "pj": 14,
         "pg": 1,
         "pe": 6,
-        "pp": 6,
+        "pp": 7,
         "gf": 3,
-        "gc": 13
+        "gc": 15
       },
       {
         "eq": "DEFENSORES DE CITY BELL",
         "pts": 7,
-        "pj": 14,
+        "pj": 15,
         "pg": 1,
         "pe": 4,
-        "pp": 9,
+        "pp": 10,
         "gf": 1,
-        "gc": 21
+        "gc": 25
       }
     ]
   },
@@ -11054,6 +11614,6 @@
       "VILLA LENCI",
       "VILLA MONTORO"
     ],
-    "actualizadoEl": "2026-12-07"
+    "actualizadoEl": "2026-12-08"
   }
 }
