@@ -1,5 +1,5 @@
 {
-  "updatedAt": "08/12/2026",
+  "updatedAt": "09/12/2026",
   "zona": "lisfi-zona-campeonato-2026",
   "fuente": "https://lisfi.com.ar/desa/zona/?zona=215",
   "clubes": [
@@ -1758,6 +1758,12 @@
           "gc": 2
         },
         {
+          "f": 14,
+          "vs": "Talleres B.",
+          "gf": 1,
+          "gc": 1
+        },
+        {
           "f": 15,
           "vs": "Hernandez",
           "gf": 1,
@@ -1910,6 +1916,12 @@
           "vs": "Cap.Chica",
           "gf": 0,
           "gc": 5
+        },
+        {
+          "f": 14,
+          "vs": "Defensa",
+          "gf": 1,
+          "gc": 1
         },
         {
           "f": 15,
@@ -3978,6 +3990,12 @@
           "gc": 0
         },
         {
+          "f": 14,
+          "vs": "Talleres B.",
+          "gf": 0,
+          "gc": 0
+        },
+        {
           "f": 15,
           "vs": "Hernandez",
           "gf": 1,
@@ -4130,6 +4148,12 @@
           "vs": "Cap.Chica",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "f": 14,
+          "vs": "Defensa",
+          "gf": 0,
+          "gc": 0
         },
         {
           "f": 15,
@@ -8430,6 +8454,12 @@
           "gc": 5
         },
         {
+          "f": 14,
+          "vs": "Talleres B.",
+          "gf": 2,
+          "gc": 2
+        },
+        {
           "f": 15,
           "vs": "Hernandez",
           "gf": 0,
@@ -8582,6 +8612,12 @@
           "vs": "Cap.Chica",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "Defensa",
+          "gf": 2,
+          "gc": 2
         },
         {
           "f": 15,
@@ -9540,6 +9576,12 @@
           "gc": 4
         },
         {
+          "f": 14,
+          "vs": "Talleres B.",
+          "gf": 0,
+          "gc": 2
+        },
+        {
           "f": 15,
           "vs": "Hernandez",
           "gf": 2,
@@ -9690,6 +9732,12 @@
         {
           "f": 13,
           "vs": "Cap.Chica",
+          "gf": 2,
+          "gc": 0
+        },
+        {
+          "f": 14,
+          "vs": "Defensa",
           "gf": 2,
           "gc": 0
         },
@@ -11090,6 +11138,13 @@
           "gc": 2
         },
         {
+          "fecha": 14,
+          "rival": "Talleres B.",
+          "cond": "V",
+          "gf": 1,
+          "gc": 1
+        },
+        {
           "fecha": 15,
           "rival": "Hernandez",
           "cond": "L",
@@ -11181,6 +11236,13 @@
           "cond": "V",
           "gf": 0,
           "gc": 5
+        },
+        {
+          "fecha": 14,
+          "rival": "Defensa",
+          "cond": "L",
+          "gf": 1,
+          "gc": 1
         },
         {
           "fecha": 15,
@@ -14066,6 +14128,13 @@
           "gc": 0
         },
         {
+          "fecha": 14,
+          "rival": "Talleres B.",
+          "cond": "V",
+          "gf": 0,
+          "gc": 0
+        },
+        {
           "fecha": 15,
           "rival": "Hernandez",
           "cond": "L",
@@ -14157,6 +14226,13 @@
           "cond": "V",
           "gf": 1,
           "gc": 1
+        },
+        {
+          "fecha": 14,
+          "rival": "Defensa",
+          "cond": "L",
+          "gf": 0,
+          "gc": 0
         },
         {
           "fecha": 15,
@@ -20032,6 +20108,13 @@
           "gc": 5
         },
         {
+          "fecha": 14,
+          "rival": "Talleres B.",
+          "cond": "V",
+          "gf": 2,
+          "gc": 2
+        },
+        {
           "fecha": 15,
           "rival": "Hernandez",
           "cond": "L",
@@ -20123,6 +20206,13 @@
           "cond": "V",
           "gf": 2,
           "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "Defensa",
+          "cond": "L",
+          "gf": 2,
+          "gc": 2
         },
         {
           "fecha": 15,
@@ -21520,6 +21610,13 @@
           "gc": 4
         },
         {
+          "fecha": 14,
+          "rival": "Talleres B.",
+          "cond": "V",
+          "gf": 0,
+          "gc": 2
+        },
+        {
           "fecha": 15,
           "rival": "Hernandez",
           "cond": "L",
@@ -21609,6 +21706,13 @@
           "fecha": 13,
           "rival": "Cap.Chica",
           "cond": "V",
+          "gf": 2,
+          "gc": 0
+        },
+        {
+          "fecha": 14,
+          "rival": "Defensa",
+          "cond": "L",
           "gf": 2,
           "gc": 0
         },
@@ -21726,13 +21830,23 @@
       },
       {
         "eq": "Talleres B.",
-        "pj": 13,
+        "pj": 14,
         "pg": 4,
-        "pe": 4,
+        "pe": 5,
         "pp": 5,
-        "gf": 13,
-        "gc": 23,
-        "pts": 12
+        "gf": 14,
+        "gc": 24,
+        "pts": 13
+      },
+      {
+        "eq": "Defensa",
+        "pj": 14,
+        "pg": 2,
+        "pe": 6,
+        "pp": 6,
+        "gf": 8,
+        "gc": 16,
+        "pts": 10
       },
       {
         "eq": "Cap.Chica",
@@ -21741,16 +21855,6 @@
         "pe": 5,
         "pp": 7,
         "gf": 10,
-        "gc": 15,
-        "pts": 9
-      },
-      {
-        "eq": "Defensa",
-        "pj": 13,
-        "pg": 2,
-        "pe": 5,
-        "pp": 6,
-        "gf": 7,
         "gc": 15,
         "pts": 9
       },
@@ -22010,13 +22114,13 @@
       },
       {
         "eq": "Talleres B.",
-        "pj": 13,
+        "pj": 14,
         "pg": 5,
-        "pe": 2,
+        "pe": 3,
         "pp": 6,
         "gf": 17,
         "gc": 20,
-        "pts": 12
+        "pts": 13
       },
       {
         "eq": "Everton",
@@ -22029,6 +22133,16 @@
         "pts": 8
       },
       {
+        "eq": "Defensa",
+        "pj": 14,
+        "pg": 2,
+        "pe": 4,
+        "pp": 8,
+        "gf": 14,
+        "gc": 32,
+        "pts": 8
+      },
+      {
         "eq": "V.S Carlos Bco.",
         "pj": 14,
         "pg": 1,
@@ -22036,16 +22150,6 @@
         "pp": 8,
         "gf": 14,
         "gc": 24,
-        "pts": 7
-      },
-      {
-        "eq": "Defensa",
-        "pj": 13,
-        "pg": 2,
-        "pe": 3,
-        "pp": 8,
-        "gf": 14,
-        "gc": 32,
         "pts": 7
       },
       {
@@ -22618,13 +22722,13 @@
       },
       {
         "eq": "Talleres B.",
-        "pj": 13,
+        "pj": 14,
         "pg": 4,
-        "pe": 4,
+        "pe": 5,
         "pp": 5,
-        "gf": 11,
-        "gc": 16,
-        "pts": 12
+        "gf": 13,
+        "gc": 18,
+        "pts": 13
       },
       {
         "eq": "S.J.Bautista",
@@ -22638,13 +22742,13 @@
       },
       {
         "eq": "Defensa",
-        "pj": 13,
+        "pj": 14,
         "pg": 3,
-        "pe": 4,
+        "pe": 5,
         "pp": 6,
-        "gf": 10,
-        "gc": 22,
-        "pts": 10
+        "gf": 12,
+        "gc": 24,
+        "pts": 11
       },
       {
         "eq": "Universitario",
@@ -22739,6 +22843,16 @@
         "pts": 18
       },
       {
+        "eq": "Talleres B.",
+        "pj": 14,
+        "pg": 7,
+        "pe": 3,
+        "pp": 4,
+        "gf": 17,
+        "gc": 17,
+        "pts": 17
+      },
+      {
         "eq": "El Carmen",
         "pj": 14,
         "pg": 7,
@@ -22756,16 +22870,6 @@
         "pp": 5,
         "gf": 26,
         "gc": 21,
-        "pts": 15
-      },
-      {
-        "eq": "Talleres B.",
-        "pj": 13,
-        "pg": 6,
-        "pe": 3,
-        "pp": 4,
-        "gf": 15,
-        "gc": 17,
         "pts": 15
       },
       {
@@ -22820,12 +22924,12 @@
       },
       {
         "eq": "Defensa",
-        "pj": 13,
+        "pj": 14,
         "pg": 1,
         "pe": 1,
-        "pp": 11,
+        "pp": 12,
         "gf": 7,
-        "gc": 36,
+        "gc": 38,
         "pts": 3
       },
       {
@@ -22863,13 +22967,13 @@
     },
     {
       "eq": "Talleres B.",
-      "pj": 82,
+      "pj": 84,
       "pg": 42,
-      "pe": 15,
+      "pe": 17,
       "pp": 25,
-      "gf": 160,
-      "gc": 95,
-      "pts": 99
+      "gf": 161,
+      "gc": 96,
+      "pts": 101
     },
     {
       "eq": "Everton",
@@ -22983,13 +23087,13 @@
     },
     {
       "eq": "Defensa",
-      "pj": 82,
+      "pj": 84,
       "pg": 18,
-      "pe": 13,
+      "pe": 15,
       "pp": 51,
-      "gf": 84,
-      "gc": 182,
-      "pts": 49
+      "gf": 85,
+      "gc": 183,
+      "pts": 51
     }
   ]
 }
