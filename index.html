@@ -3684,6 +3684,24 @@ function cumplesPorMes(filtro){
   meses.forEach(m => m.sort((a, b) => a.d - b.d || a.nombre.localeCompare(b.nombre, 'es')));
   return meses;
 }
+/* ── PRESENCIA ──
+   Cada entrenamiento guarda quiénes estaban en la lista ESE día (presentes + ausentes). Los porcentajes salen
+   de ahí y no del plantel de hoy: así un alta nueva no baja los meses viejos ni arranca con faltas de cuando
+   no estaba, y una baja no infla los promedios. A nivel de módulo: lo usan el profe y el coordinador. */
+function estabaEnLista(s, nombre){ return ((s && s.present) || []).includes(nombre) || ((s && s.absent) || []).includes(nombre); }
+// Un jugador: { vino, total, pct } — pct es null si nunca estuvo en la lista
+function presenciaDe(nombre, sesiones){
+  const suyas = sesiones.filter(s => estabaEnLista(s, nombre));
+  const vino = suyas.filter(s => (s.present || []).includes(nombre)).length;
+  return { vino, total: suyas.length, pct: suyas.length ? Math.round(vino / suyas.length * 100) : null };
+}
+// Un grupo de entrenamientos: presentes sobre anotados (0 si no hay nadie)
+function presenciaDeSesiones(sesiones){
+  let vino = 0, total = 0;
+  sesiones.forEach(s => { vino += new Set(s.present || []).size; total += new Set([...(s.present || []), ...(s.absent || [])]).size; });
+  return total ? Math.round(vino / total * 100) : 0;
+}
+
 /* ══════════ CLIMA DE LA SEMANA ══════════
    Pronóstico de MET Norway (api.met.no, CC BY 4.0: hay que citar la fuente; permite uso comercial).
    · La ciudad es la del club: clubs/{id}/ciudad ("La Plata, Buenos Aires") + clubs/{id}/ciudadGeo {lat,lon}.
@@ -5296,10 +5314,13 @@ function _statsSemanaPorJugador(semana){
   // _entrenosEfectivosSemana.
   const diasValidos=_entrenosEfectivosSemana(semana.lunes, semana.domingo)
     .filter(x=>!x.suspendido && !x.futuro).map(x=>x.iso);
-  const esperados=diasValidos.length;
   const out={};
+  const fechas=Object.keys(attendance).sort();
   PLAYERS.forEach(name=>{
-    out[name]={ asistidos: diasValidos.filter(iso=>(attendance[iso]&&attendance[iso].present||[]).includes(name)).length, esperados };
+    // Solo se le esperan los días desde que está en el plantel (ver PRESENCIA)
+    const desde=fechas.find(f=>estabaEnLista(attendance[f],name));
+    const suyos=diasValidos.filter(iso=>desde && iso>=desde && (!attendance[iso] || estabaEnLista(attendance[iso],name)));
+    out[name]={ asistidos: suyos.filter(iso=>(attendance[iso]&&attendance[iso].present||[]).includes(name)).length, esperados: suyos.length };
   });
   return out;
 }
@@ -5535,7 +5556,7 @@ function renderHistory(filter,mode){
 
 function appendSessCard(container,d){
   const attendance = ASIS();          // la sesión puede ser de otra zona del año
-  const s=attendance[d],pct=Math.round((s.present||[]).length/PLAYERS.length*100);
+  const s=attendance[d],pct=presenciaDeSesiones([s]);
   const c=document.createElement('div'); c.className='card';
   const presHtml=(s.present||[]).map(p=>`<span class="pill pill-g">${p}</span>`).join('');
   const reasonMap=s.reasons||{};
@@ -5557,7 +5578,7 @@ function appendSessCard(container,d){
 function appendSessCardCompact(container,d){
   const attendance = ASIS();
   const s=attendance[d]; if(!s) return;
-  const pct=Math.round((s.present||[]).length/PLAYERS.length*100);
+  const pct=presenciaDeSesiones([s]);
   const expandido=_histExpandidos.has(d);
   const c=document.createElement('div'); c.className='card'; c.style.cursor='pointer';
   let inner='<div class="ctop"><div><div class="ctitle" style="font-size:var(--f-sm)">'+fmtD(d)+'</div>'+
@@ -5620,7 +5641,7 @@ function renderTrendChart(mf){
   wrap.style.display='block';
 
   const data=dates.map(d=>({
-    d,pct:Math.round((attendance[d].present||[]).length/PLAYERS.length*100)
+    d,pct:presenciaDeSesiones([attendance[d]])
   }));
   const W=600,H=100,pL=28,pR=38,pT=10,pB=22;
   const iW=W-pL-pR,iH=H-pT-pB;
@@ -5675,7 +5696,7 @@ function renderStats(mf){
   // elegido para sacar el filtro; así queda un botón directo, igual que
   // cualquier mes de la grilla.
   const totAnioEnt=Object.keys(attendance).length;
-  const avgAnio=totAnioEnt===0?0:Math.round(Object.keys(attendance).reduce((a,d)=>a+(attendance[d].present||[]).length,0)/totAnioEnt/PLAYERS.length*100);
+  const avgAnio=presenciaDeSesiones(Object.values(attendance));
   const cAnio=document.createElement('div');
   cAnio.style.cssText='background:var(--surface2);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-5) var(--sp-5) var(--sp-4);cursor:pointer;transition:border-color 0.2s'+(!selStatsMonth?';border-color:var(--green)':'');
   cAnio.onclick=()=>renderStats(null);
@@ -5683,7 +5704,7 @@ function renderStats(mf){
   grid.appendChild(cAnio);
   allM.forEach(m=>{
     const sess=Object.keys(attendance).filter(d=>d.startsWith(m)),tot=sess.length;
-    const avg=tot===0?0:Math.round(sess.reduce((a,d)=>a+(attendance[d].present||[]).length,0)/tot/PLAYERS.length*100);
+    const avg=presenciaDeSesiones(sess.map(d=>attendance[d]));
     const [y,mo]=m.split('-'),c=document.createElement('div');
     c.style.cssText='background:var(--surface2);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-5) var(--sp-5) var(--sp-4);cursor:pointer;transition:border-color 0.2s'+(selStatsMonth===m?';border-color:var(--green)':'');
     c.onclick=()=>renderStats(selStatsMonth===m?null:m);
@@ -5696,18 +5717,23 @@ function renderStats(mf){
   // sinAviso: faltas SIN motivo cargado, en el período elegido — es la señal
   // de compromiso real (una lesión o un aviso a tiempo no cuentan en contra).
   const ps=PLAYERS.map(name=>{
-    const count=fd.filter(d=>(attendance[d].present||[]).includes(name)).length;
+    const pr=presenciaDe(name, fd.map(d=>attendance[d]));
     const sinAviso=fd.filter(d=>{
       const s=attendance[d];
       return (s.absent||[]).includes(name) && ((s.reasons&&s.reasons[name])||'sinaviso')==='sinaviso';
     }).length;
-    return{name,count,pct:Math.round(count/tot*100),sinAviso};
-  }).sort((a,b)=>b.pct-a.pct);
+    return{name,count:pr.vino,suyos:pr.total,pct:pr.pct,sinAviso};
+  }).sort((a,b)=>(b.pct??-1)-(a.pct??-1));     // sin entrenamientos todavía: al final
   list.innerHTML='';
-  ps.forEach(({name,count,pct,sinAviso})=>{
+  ps.forEach(({name,count,suyos,pct,sinAviso})=>{
+    if(pct===null){
+      const n=document.createElement('div'); n.className='statcard';
+      n.innerHTML='<div class="stattop"><div class="statname">'+name+'</div><div class="statpct" style="color:var(--muted)">—</div></div><div class="statdet">Todavía no estuvo en ningún entrenamiento'+(mf?' de este mes':'')+'</div>';
+      list.appendChild(n); return;
+    }
     const cls=pClass(pct),c=document.createElement('div');c.className='statcard';
     const avisoBadge=sinAviso>0?' <span title="'+sinAviso+' falta'+(sinAviso!==1?'s':'')+' sin aviso" style="color:var(--red);font-size:var(--f-micro);">'+'&#9679;'.repeat(Math.min(sinAviso,3))+'</span>':'';
-    c.innerHTML='<div class="stattop"><div class="statname">'+name+avisoBadge+'</div><div class="statpct '+cls+'">'+pct+'%</div></div><div class="prog"><div class="progf '+cls+'" style="width:'+pct+'%"></div></div><div class="statdet">'+count+' / '+tot+' entrenamientos</div>';
+    c.innerHTML='<div class="stattop"><div class="statname">'+name+avisoBadge+'</div><div class="statpct '+cls+'">'+pct+'%</div></div><div class="prog"><div class="progf '+cls+'" style="width:'+pct+'%"></div></div><div class="statdet">'+count+' / '+suyos+' entrenamientos</div>';
     list.appendChild(c);
   });
 
@@ -12163,12 +12189,10 @@ async function startCoordApp(){
     const plantel = (D[catKey] && D[catKey].plantel) || [];
     const ses = Object.values(datosDeCat(catKey).sesiones);
     if(!plantel.length || !ses.length) return null;
-    let suma = 0;
-    plantel.forEach(n => {
-      const veces = ses.filter(s => (s.present||[]).includes(n)).length;
-      suma += veces / ses.length;
-    });
-    return Math.round(suma / plantel.length * 100);
+    // Cada jugador, sobre los entrenamientos en los que estaba en la lista; los que todavía no tienen, no cuentan
+    const ps = plantel.map(n => presenciaDe(n, ses)).filter(x => x.total);
+    if(!ps.length) return null;
+    return Math.round(ps.reduce((a, x) => a + x.vino / x.total, 0) / ps.length * 100);
   }
 
   /* Fechas que ya se jugaron y quedaron SIN citación cargada.
@@ -12682,7 +12706,7 @@ async function startCoordApp(){
         '</div></div>';
     });
     h += '</div>';
-    h += '<div class="cnota">La presencia usa el plantel real de cada categoría y suma todas las zonas '+
+    h += '<div class="cnota">La presencia cuenta a cada jugador desde que está en el plantel y suma todas las zonas '+
          'del año: cuando el club pasa a la zona que viene, estos números siguen, no arrancan de cero.</div>';
     return h;
   }
@@ -12697,9 +12721,7 @@ async function startCoordApp(){
   function fichaDeJugador(catKey, nombre){
     const d = datosDeCat(catKey);
     const ses = Object.values(d.sesiones);
-    const pres = ses.length
-      ? Math.round(ses.filter(s => (s.present||[]).includes(nombre)).length / ses.length * 100)
-      : null;
+    const pres = presenciaDe(nombre, ses).pct;      // null si todavía no estuvo en ninguno
     // Citaciones del año, ordenadas, con cuánto jugó en cada una.
     // Sin savedAt/"0#": las fechas de fixture ("001".."022") comparaban como
     // texto contra las fechas reales de los amistosos ("2026-08-30"), y como
@@ -12785,7 +12807,7 @@ async function startCoordApp(){
     const totalSes = Object.values(porMes).reduce((n,m)=>n+m.total,0);
     const totalVino = Object.values(porMes).reduce((n,m)=>n+m.vino,0);
     // Últimos 6 entrenamientos: la foto corta, que es la que dispara la charla
-    const ultimos6 = Object.entries(d.sesiones).sort((x,y)=> y[0].localeCompare(x[0])).slice(0,6);
+    const ultimos6 = Object.entries(d.sesiones).filter(([,ses]) => estabaEnLista(ses, nombre)).sort((x,y)=> y[0].localeCompare(x[0])).slice(0,6);
     const vino6 = ultimos6.filter(([,ses]) => (ses.present||[]).includes(nombre)).length;
     // Si el último partido lo dejaron afuera por un motivo registrado, va al lado
     const ultNC = racha.length ? racha[racha.length-1] : null;
@@ -12913,12 +12935,12 @@ async function startCoordApp(){
 
   function fichaEntrenamientos(j){
     if(!j.totalSes) return '<div class="fsec">'+_seccionTitulo('Entrenamientos', 'var(--win)')+
-      '<div class="cnota" style="margin-top:0">Sin entrenamientos cargados este año para esta categoría.</div></div>';
+      '<div class="cnota" style="margin-top:0">Todavía no estuvo en ningún entrenamiento este año.</div></div>';
     let h = '<div class="fsec">'+_seccionTitulo('Entrenamientos', 'var(--win)');
 
     const p6 = j.ultimos6 ? Math.round(j.vino6 / j.ultimos6 * 100) : null;
     h += '<div class="cgrid kpis fk">'+
-      '<div class="ckpi"><div class="n '+pctCls(j.pres)+'">'+j.pres+'%</div><div class="l">presencia</div></div>'+
+      '<div class="ckpi"><div class="n '+(j.pres===null ? 'cero' : pctCls(j.pres))+'">'+(j.pres===null ? '—' : j.pres+'%')+'</div><div class="l">presencia</div></div>'+
       '<div class="ckpi"><div class="n">'+j.totalVino+'<small> de '+j.totalSes+'</small></div><div class="l">asistió</div></div>'+
       (p6 === null ? '' : '<div class="ckpi"><div class="n '+pctCls(p6)+'">'+p6+'%</div>'+
         '<div class="l">últimos '+j.ultimos6+' &middot; '+j.vino6+' de '+j.ultimos6+'</div></div>')+
