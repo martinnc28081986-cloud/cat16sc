@@ -686,6 +686,25 @@
   .csec .cont { margin-left:auto; font-family:'DM Sans',sans-serif; font-size:var(--f-sm);
                 letter-spacing:0; text-transform:none; color:var(--muted); font-weight:400; }
 
+  /* ── CLIMA DE LA SEMANA (Hoy del coordinador y Entreno del profe) ── */
+  .clima { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-5); margin-bottom:var(--sp-5); font-size:var(--f-md); }
+  .clima button { font-family:inherit; }
+  .clima-cab { display:block; width:100%; background:none; border:none; padding:0; color:var(--text); text-align:left; cursor:pointer; font-size:var(--f-md); }
+  .clima-fila { display:flex; align-items:center; justify-content:space-between; gap:var(--sp-4); }
+  .clima-ahora { display:flex; align-items:center; gap:var(--sp-4); }
+  .clima-ahora .ico { font-size:var(--f-2xl); color:var(--accent); display:inline-flex; }
+  .clima-t { font-family:var(--font-display); font-weight:700; font-size:var(--f-2xl); line-height:1.1; }
+  .clima-m { color:var(--muted); font-size:var(--f-sm); }
+  .clima-m .ico { color:var(--accent); }
+  .clima-dia { display:grid; grid-template-columns:40px 24px minmax(0,1fr) auto; align-items:center; gap:var(--sp-4); padding:var(--sp-4) 0; border-top:1px solid var(--border); }
+  .clima-dia .ico { font-size:var(--f-xl); color:var(--accent); display:inline-flex; }
+  .clima-dia b { font-family:var(--font-display); font-weight:700; font-size:var(--f-lg); white-space:nowrap; }
+  .clima-pie { border-top:1px solid var(--border); padding-top:var(--sp-4); color:var(--muted); font-size:var(--f-sm); line-height:1.6; }
+  .clima-pie a { color:var(--muted); text-decoration:underline; }
+  .clima-lnk { background:none; border:none; color:var(--accent); font-size:var(--f-sm); padding:var(--sp-4) var(--sp-5) var(--sp-4) 0; cursor:pointer; }
+  .clima-busca { display:flex; gap:var(--sp-4); margin-top:var(--sp-4); }
+  .clima-busca input { flex:1; min-width:0; }
+  .clima-op { display:block; width:100%; text-align:left; background:var(--surface2); color:var(--text); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-5); margin-top:var(--sp-3); cursor:pointer; font-size:var(--f-md); }
   .ccard { background:var(--surface); border:1px solid var(--border);
            border-radius:var(--r-md); padding:var(--sp-5); margin-bottom:var(--sp-4); }
   .ccard.acento { border-color:rgba(var(--accent-rgb),.35); background:rgba(var(--accent-rgb),.06); }
@@ -1016,6 +1035,7 @@
 
 <!-- TAB 1 — LISTA -->
 <div id="view-tomar" class="view active">
+  <div class="clima-slot"></div>
   <div class="row">
     <div class="f1"><input type="date" id="sessionDate"></div>
     <button class="btn btn-g" id="saveBtn" onclick="saveSession()">&#128190; Guardar</button>
@@ -1357,6 +1377,15 @@ var ICONOS = {
   prohibido: '<circle cx="12" cy="12" r="8.6"/><path d="M6 6l12 12"/>',
   // Uso de la app: reloj
   reloj:     '<circle cx="12" cy="12" r="8.6"/><path d="M12 7v5.2l3.4 2"/>',
+  // Clima
+  sol:       '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/>',
+  solnube:   '<circle cx="8.4" cy="8.4" r="3"/><path d="M8.4 2.6v1.2M2.6 8.4h1.2M4.3 4.3l.9.9M12.5 4.3l-.9.9"/><path d="M9.6 19.4h7.6a3.4 3.4 0 0 0 .4-6.8 4.8 4.8 0 0 0-9-.2 3.6 3.6 0 0 0 1 7Z"/>',
+  nube:      '<path d="M7.4 18.6h9.4a4 4 0 0 0 .5-8 5.6 5.6 0 0 0-10.6-.3 4.2 4.2 0 0 0 .7 8.3Z"/>',
+  lluvia:    '<path d="M7.4 15h9.4a4 4 0 0 0 .5-8A5.6 5.6 0 0 0 6.7 6.700 4.2 4.2 0 0 0 7.4 15Z"/><path d="M8.6 18l-.9 2.600M12.500 18l-.9 2.600M16.400 18l-.9 2.600"/>',
+  tormenta:  '<path d="M7.4 14.600h9.400a4 4 0 0 0 .5-8A5.600 5.600 0 0 0 6.700 6.300a4.200 4.200 0 0 0 .7 8.300Z"/><path d="M12.800 11.800l-2.600 4.400h3.400l-2.200 4.400"/>',
+  nieve:     '<path d="M7.4 15h9.4a4 4 0 0 0 .5-8A5.6 5.6 0 0 0 6.7 6.7 4.200 4.200 0 0 0 7.400 15Z"/><path d="M8 19h.01M12 20.500h.01M16 19h.01"/>',
+  niebla:    '<path d="M4 8h16M6.500 12h11M4 16h16"/>',
+  pin:       '<path d="M12 21s6.600-5.900 6.600-11a6.600 6.600 0 0 0-13.200 0c0 5.100 6.600 11 6.600 11Z"/><circle cx="12" cy="10" r="2.400"/>',
   // Cumpleaños: torta con una vela
   torta:     '<path d="M4 21h16v-7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7z"/><path d="M4 17c2 1.4 3.2 1.4 5 0s3-1.4 5 0 3 1.4 6 0"/><path d="M12 12V8"/><path d="M12 3c1 1 1.4 1.8 0 3-1.4-1.2-1-2 0-3z"/>'
 };
@@ -2548,6 +2577,7 @@ function _launchByRole(profile){
     : (role === 'coordinator' && profile.isProfeCoord ? _catsDePerfil(profile) : []);
   // Quién deja su ficha en la lista de profes del club (el coordinador que no da clases, no)
   window._cumpleStaffRol = role === 'profe' ? 'profe' : (role === 'coordinator' && profile.isProfeCoord ? 'coord' : '');
+  if(role === 'profe' || role === 'coordinator') climaIniciar();
   if(role === 'profe' || role === 'coordinator') cargarCumples();
   else { CUMPLES = {}; _cumplesCargados = false; cumpleAvisoOcultar(); }
   document.getElementById('loginScreen').style.display='none';
@@ -3654,6 +3684,224 @@ function cumplesPorMes(filtro){
   meses.forEach(m => m.sort((a, b) => a.d - b.d || a.nombre.localeCompare(b.nombre, 'es')));
   return meses;
 }
+/* ══════════ CLIMA DE LA SEMANA ══════════
+   Pronóstico de MET Norway (api.met.no, CC BY 4.0: hay que citar la fuente; permite uso comercial).
+   · La ciudad es la del club: clubs/{id}/ciudad ("La Plata, Buenos Aires") + clubs/{id}/ciudadGeo {lat,lon}.
+     La elige una vez el coordinador, con el buscador oficial georef (apis.datos.gob.ar).
+   · "Usar mi ubicación" es opcional, por dispositivo, y no se guarda en Firebase.
+   · Las coordenadas van con 2 decimales (~1 km). El pronóstico queda guardado en el teléfono y no se
+     vuelve a pedir hasta que vence (mínimo 1 hora), como piden las condiciones del servicio.
+   · A nivel de módulo: lo usan el profe y el coordinador. Todo el estado se rearma al cambiar de club. */
+const _CLIMA_GPS = 'clima_gps', _CLIMA_HORA = 3600000;
+const _CLIMA_DIAS = ['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
+let _clima = { path:'', estado:'nada' };
+
+const _climaLs = { get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } },
+                   set(k,v){ try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch(e){} } };
+const _climaR = n => Math.round(Number(n) * 100) / 100;
+const _climaLocal = t => new Date(t - 3 * _CLIMA_HORA);               // hora argentina, leída con getUTC*
+const _climaIso = t => _climaLocal(t).toISOString().slice(0, 10);
+
+// Deja solo lo que se usa de la respuesta: [hora, temp, símbolo, mm, horas que cubre, mín, máx]
+function climaRecortar(json){
+  const out = []; let hasta = 0;
+  ((json && json.properties && json.properties.timeseries) || []).forEach(x => {
+    const t = Date.parse(x.time), d = x.data || {};
+    if(!(t >= hasta) || !d.instant) return;                           // ya cubierta por el bloque anterior
+    const b = d.next_1_hours || d.next_6_hours; if(!b) return;
+    const h = d.next_1_hours ? 1 : 6, det = b.details || {}, T = d.instant.details.air_temperature;
+    out.push([t, T, (b.summary && b.summary.symbol_code) || '', det.precipitation_amount || 0, h,
+              det.air_temperature_min ?? T, det.air_temperature_max ?? T]);
+    hasta = t + h * _CLIMA_HORA;
+  });
+  return out;
+}
+function _climaCielo(sym, mm){
+  if(/thunder/.test(sym)) return ['tormenta', 'Tormenta'];
+  if(/snow|sleet/.test(sym)) return ['nieve', 'Nieve'];
+  if(mm >= 20) return ['lluvia', 'Lluvia fuerte'];
+  if(mm >= 1 || (mm === null && /rain/.test(sym))) return ['lluvia', 'Lluvia'];
+  if(/^fog/.test(sym)) return ['niebla', 'Niebla'];
+  if(/^(clearsky|fair)/.test(sym)) return ['sol', 'Despejado'];
+  if(/^partlycloudy/.test(sym)) return ['solnube', 'Algo nublado'];
+  return ['nube', 'Nublado'];
+}
+// Resume por día. Hoy es "lo que queda del día". Un día sin datos de la tarde no se muestra.
+function climaResumir(filas, ahora){
+  const vig = filas.filter(f => f[0] + f[4] * _CLIMA_HORA > ahora), dias = {};
+  vig.forEach(f => {
+    const d = dias[_climaIso(f[0])] = dias[_climaIso(f[0])] || { iso:_climaIso(f[0]), min:99, max:-99, mm:0, s:{}, tarde:false, especial:'' };
+    d.min = Math.min(d.min, f[5]); d.max = Math.max(d.max, f[6]); d.mm += f[3];
+    const h = _climaLocal(f[0]).getUTCHours();
+    if(h + f[4] > 15) d.tarde = true;
+    if(/thunder/.test(f[2])) d.especial = 'thunder';
+    else if(/snow|sleet/.test(f[2]) && !d.especial) d.especial = 'snow';
+    // El cielo del día es el de las horas de luz; de noche solo cuenta si no hay otra cosa
+    const base = f[2].replace(/_.*/, ''), peso = (h >= 8 && h < 20) ? f[4] * 100 : f[4];
+    if(!/rain|snow|sleet|thunder/.test(base)) d.s[base] = (d.s[base] || 0) + peso;
+  });
+  const hoy = _climaIso(ahora);
+  const lista = Object.values(dias).filter(d => d.iso === hoy || d.tarde).slice(0, 7).map(d => {
+    const cielo = Object.keys(d.s).sort((a, b) => d.s[b] - d.s[a])[0] || 'cloudy';
+    const c = _climaCielo(d.especial || cielo, d.mm), mm = Math.round(d.mm);
+    return { nom: d.iso === hoy ? 'Hoy' : _CLIMA_DIAS[new Date(d.iso + 'T12:00:00Z').getUTCDay()], ico:c[0],
+             txt: c[1] + (mm >= 1 ? ' · ' + mm + ' mm' : ''), min:Math.round(d.min), max:Math.round(d.max), mm };
+  });
+  const a = vig[0];
+  return { lista, ahora: a && a[0] <= ahora + _CLIMA_HORA ? { t:Math.round(a[1]), c:_climaCielo(a[2], null) } : null };
+}
+
+async function _climaJson(url){
+  const r = await fetch(url); if(!r.ok) throw new Error('clima HTTP ' + r.status);
+  return { j: await r.json(), vence: Date.parse(r.headers.get('expires') || '') || 0 };
+}
+async function climaBuscarCiudad(nombre, provincia){
+  const { j } = await _climaJson('https://apis.datos.gob.ar/georef/api/localidades?max=15&campos=nombre,provincia.nombre,departamento.nombre,centroide&nombre=' +
+    encodeURIComponent(nombre) + (provincia ? '&provincia=' + encodeURIComponent(provincia) : ''));
+  const vistos = {}, out = [];
+  (j.localidades || []).forEach(l => {
+    const o = { n:l.nombre, d:(l.departamento || {}).nombre || '', p:(l.provincia || {}).nombre || '', lat:_climaR(l.centroide.lat), lon:_climaR(l.centroide.lon) };
+    const k = _claveEquipo(o.n + o.d + o.p); if(!vistos[k]){ vistos[k] = 1; out.push(o); }
+  });
+  const q = _claveEquipo(nombre);                                      // primero el nombre exacto
+  return out.sort((a, b) => (_claveEquipo(b.n) === q) - (_claveEquipo(a.n) === q)).slice(0, 6);
+}
+
+window.climaIniciar = climaIniciar;
+function climaIniciar(){
+  const c = _clima = { path:CLUB_PATH, estado:'cargando', abierto:false, club:null, lugar:null, filas:null, ts:0, buscando:false, q:'', ops:null, msg:'' };
+  climaPintar();
+  (async () => {
+    try {
+      const [a, b] = await Promise.all([ get(ref(db, c.path + '/ciudad')), get(ref(db, c.path + '/ciudadGeo')) ]);
+      const nom = a.val(), geo = b.val();
+      if(nom && geo && isFinite(geo.lat) && isFinite(geo.lon)) c.club = { n:String(nom), lat:_climaR(geo.lat), lon:_climaR(geo.lon) };
+      else if(nom){                                                    // ciudad cargada a mano, sin coordenadas
+        const [n, p] = String(nom).split(',').map(x => x.trim());
+        const o = (await climaBuscarCiudad(n, p))[0];
+        if(o && _claveEquipo(o.n) === _claveEquipo(n)) c.club = { n:String(nom), lat:o.lat, lon:o.lon };
+      }
+    } catch(e){ console.info('clima: no se pudo leer la ciudad', e.message); c.fallo = true; }
+    if(_clima !== c) return;                                           // cambió de club mientras tanto
+    if(_climaLs.get(_CLIMA_GPS)) await _climaUbicar(c); else await _climaCargar(c, c.club);
+  })();
+}
+async function _climaCargar(c, lugar){
+  c.lugar = lugar; c.filas = null;
+  if(!lugar){ c.estado = c.fallo ? 'error' : 'sin-ciudad'; if(_clima === c) climaPintar(); return; }
+  const clave = 'clima_' + lugar.lat + '_' + lugar.lon, g = _climaLs.get(clave);
+  if(g && Array.isArray(g.f)){ c.filas = g.f; c.ts = g.ts; }
+  if(!c.filas || Date.now() > g.vence){
+    if(_clima === c) climaPintar();
+    try {
+      const { j, vence } = await _climaJson('https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=' + lugar.lat + '&lon=' + lugar.lon);
+      const f = climaRecortar(j); if(!f.length) throw new Error('clima: respuesta vacía');
+      if(c.lugar !== lugar) return;
+      c.filas = f; c.ts = Date.now();
+      _climaLs.set(clave, { f, ts:c.ts, vence:Math.max(vence, c.ts + _CLIMA_HORA) });
+    } catch(e){ console.info('clima: sin pronóstico nuevo', e.message); }   // queda el último guardado
+  }
+  if(_clima !== c || c.lugar !== lugar) return;
+  c.estado = c.filas ? 'ok' : 'error'; climaPintar();
+}
+async function _climaUbicar(c){
+  c.msg = '';
+  try {
+    if(!navigator.geolocation) throw new Error('sin geolocalización');
+    const pos = await new Promise((ok, no) => navigator.geolocation.getCurrentPosition(ok, no, { timeout:10000, maximumAge:1800000 }));
+    if(_clima !== c) return;
+    const l = { lat:_climaR(pos.coords.latitude), lon:_climaR(pos.coords.longitude), n:'Tu ubicación', gps:true };
+    try {
+      const u = (await _climaJson('https://apis.datos.gob.ar/georef/api/ubicacion?lat=' + l.lat + '&lon=' + l.lon)).j.ubicacion || {};
+      l.n = (u.municipio && u.municipio.nombre) || (u.departamento && u.departamento.nombre) || l.n;
+    } catch(e){}
+    if(_clima !== c) return;
+    _climaLs.set(_CLIMA_GPS, 1);
+    await _climaCargar(c, l);
+  } catch(e){
+    if(_clima !== c) return;
+    if(e && e.code === 1) _climaLs.set(_CLIMA_GPS, null);              // dijo que no: no se insiste
+    c.msg = 'No pudimos ver tu ubicación.' + (c.club ? ' Te mostramos la ciudad del club.' : '');
+    await _climaCargar(c, c.club);
+  }
+}
+
+function _climaHtml(coord){
+  const c = _clima, E = _cumEsc, puede = coord && !window._soloLectura;
+  const gps = '<button class="clima-lnk" data-clima="gps">Usar mi ubicación</button>';
+  const msg = c.msg ? '<div class="clima-m" role="status" style="margin-top:var(--sp-3)">' + E(c.msg) + '</div>' : '';
+  const buscador = () => '<div class="clima-busca"><input type="text" class="clima-q" aria-label="Ciudad del club" placeholder="Ej.: La Plata" value="' + E(c.q).replace(/"/g, '&quot;') + '">' +
+    '<button class="btn btn-g" data-clima="buscar">Buscar</button></div>' +
+    (c.ops ? c.ops.map((o, i) => '<button class="clima-op" data-clima="elegir" data-i="' + i + '">' + E(o.n) + '<br><span class="clima-m">' + E([o.d, o.p].filter(Boolean).join(', ')) + '</span></button>').join('') : '');
+  if(c.estado === 'nada') return '';
+  if(c.estado === 'cargando' && !c.filas) return '<div class="clima clima-m">Cargando el clima…</div>';
+  if(c.estado === 'sin-ciudad')
+    return '<div class="clima"><b>Clima de la semana</b><div class="clima-m">' +
+      (puede ? '¿En qué ciudad está el club? Se carga una sola vez y la ven todos los profes.' : 'Falta que el coordinador cargue la ciudad del club.') + '</div>' +
+      (puede ? buscador() : '') + msg + gps + '</div>';
+  const r = c.filas ? climaResumir(c.filas, Date.now()) : null;
+  if(!r || !r.lista.length)
+    return '<div class="clima"><span class="clima-m">No pudimos traer el pronóstico.</span> <button class="clima-lnk" data-clima="reintentar">Reintentar</button></div>';
+  const h = r.lista[0], a = r.ahora, act = _climaLocal(c.ts), dosD = n => String(n).padStart(2, '0');
+  const hora = (_climaIso(c.ts) === _climaIso(Date.now()) ? '' : _CLIMA_DIAS[act.getUTCDay()] + ' ' + act.getUTCDate() + ' · ') + dosD(act.getUTCHours()) + ':' + dosD(act.getUTCMinutes());
+  let x = '<div class="clima"><button class="clima-cab" data-clima="abrir" aria-expanded="' + c.abierto + '">' +
+    '<span class="clima-fila"><span class="clima-m">' + icono('pin') + ' ' + E(c.lugar.n.split(',')[0]) + '</span><span class="clima-m">' + (c.abierto ? 'Cerrar &#9650;' : 'Ver semana &#9660;') + '</span></span>' +
+    '<span class="clima-fila" style="margin-top:var(--sp-3)"><span class="clima-ahora">' + icono(a ? a.c[0] : h.ico) +
+      (a ? '<span class="clima-t">' + a.t + '°</span><span>' + a.c[1] + '</span>' : '<span>' + h.txt + '</span>') + '</span>' +
+    '<span class="clima-m" style="text-align:right">' + (h.nom === 'Hoy' ? 'Resto del día' : h.nom) + '<br>' + h.min + '° / ' + h.max + '°' + (h.mm ? ' · ' + h.mm + ' mm' : '') + '</span></span></button>' + msg;
+  if(c.abierto){
+    x += '<div style="margin-top:var(--sp-5)">' + r.lista.map(d => '<div class="clima-dia"><span>' + d.nom + '</span>' + icono(d.ico) +
+      '<span class="clima-m">' + d.txt + '</span><b>' + d.min + '° / ' + d.max + '°</b></div>').join('') + '</div><div class="clima-pie">' +
+      (c.lugar.gps ? '<button class="clima-lnk" data-clima="club">' + (c.club ? 'Volver a ' + E(c.club.n.split(',')[0]) : 'Dejar de usar mi ubicación') + '</button>' : gps) +
+      (puede ? '<button class="clima-lnk" data-clima="cambiar">Cambiar ciudad del club</button>' + (c.buscando ? buscador() : '') : '') +
+      '<div>Actualizado ' + hora + ' · Datos: <a href="https://www.met.no/en" target="_blank" rel="noopener">MET Norway</a> (<a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>), resumidos por MI PLANTEL</div>' +
+      '<div>No incluye alertas. Consultalas en <a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">el SMN</a>.</div></div>';
+  }
+  return x + '</div>';
+}
+function climaPintar(){
+  document.querySelectorAll('.clima-slot').forEach(s => {
+    const foco = s.contains(document.activeElement) && document.activeElement.classList.contains('clima-q');
+    try { s.innerHTML = _clima.path === CLUB_PATH ? _climaHtml(!!s.dataset.coord) : ''; }
+    catch(e){ s.innerHTML = ''; console.warn('clima: error pintando', e); }   // el clima nunca rompe la pantalla
+    if(foco){ const q = s.querySelector('.clima-q'); if(q){ q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }
+  });
+}
+document.addEventListener('input', e => { if(e.target.classList && e.target.classList.contains('clima-q')) _clima.q = e.target.value; });
+document.addEventListener('keydown', e => { if(e.key === 'Enter' && e.target.classList && e.target.classList.contains('clima-q')) _climaAccion('buscar'); });
+document.addEventListener('click', e => {
+  const b = e.target.closest && e.target.closest('[data-clima]'); if(!b) return;
+  const slot = b.closest('.clima-slot'), acc = b.dataset.clima;
+  _climaAccion(acc, b.dataset.i);
+  if(acc === 'abrir' && slot){ const n = slot.querySelector('.clima-cab'); if(n) n.focus({ preventScroll:true }); }
+});
+async function _climaAccion(acc, i){
+  const c = _clima;
+  if(acc === 'abrir'){ c.abierto = !c.abierto; return climaPintar(); }
+  if(acc === 'gps') return _climaUbicar(c);
+  if(acc === 'club'){ _climaLs.set(_CLIMA_GPS, null); c.msg = ''; return _climaCargar(c, c.club); }
+  if(acc === 'reintentar') return climaIniciar();
+  if(acc === 'cambiar'){ c.buscando = !c.buscando; c.ops = null; c.q = ''; c.msg = ''; return climaPintar(); }
+  if(acc === 'buscar'){
+    const q = c.q.trim(); c.ops = null;
+    if(q.length < 3){ c.msg = 'Escribí el nombre de la ciudad.'; return climaPintar(); }
+    c.msg = 'Buscando…'; climaPintar();
+    try { const [n, p] = q.split(',').map(x => x.trim()); c.ops = await climaBuscarCiudad(n, p); c.msg = c.ops.length ? '' : 'No encontramos esa ciudad.'; }
+    catch(e){ c.msg = 'No se pudo buscar. Probá de nuevo en un rato.'; }
+    return climaPintar();
+  }
+  if(acc === 'elegir'){
+    const o = c.ops && c.ops[i]; if(!o || window._soloLectura) return;
+    const ciudad = o.n + ', ' + o.p;
+    try { await update(ref(db, c.path), { ciudad, ciudadGeo:{ lat:o.lat, lon:o.lon } }); }
+    catch(e){ c.msg = 'No se pudo guardar la ciudad.'; return climaPintar(); }
+    Object.assign(c, { club:{ n:ciudad, lat:o.lat, lon:o.lon }, ops:null, q:'', msg:'', buscando:false });
+    _climaLs.set(_CLIMA_GPS, null);
+    showToast('Ciudad del club guardada');
+    return _climaCargar(c, c.club);
+  }
+}
+
 function cumplesSemana(){
   const h = new Date(); h.setHours(12, 0, 0, 0);
   const lunes = new Date(h); lunes.setDate(h.getDate() - ((h.getDay() + 6) % 7));
@@ -10023,6 +10271,7 @@ window.saEntrarComo = function(cat, clubId){
   window._cumpleCatsPropias = cat === 'coord' ? [] : [cat];
   window._cumpleStaffRol = '';          // el super admin no figura como profe
   cargarCumples();
+  climaIniciar();
   // Ocultar todo antes de lanzar
   document.getElementById('superadmin-app').style.display = 'none';
   document.getElementById('coord-app').style.display = 'none';
@@ -12170,7 +12419,8 @@ async function startCoordApp(){
   function vistaHoy(){
     if(!cargado) return spinner;
     const prox = proximaFecha(), ult = ultimaJugada();
-    let h = cumplesSemanaHtml();    // cumpleaños de la semana (todo el club)
+    let h = '<div class="clima-slot" data-coord="1"></div>' +   // lo llena climaPintar()
+            cumplesSemanaHtml();    // cumpleaños de la semana (todo el club)
 
     if(!_hayFixture){
       h += '<div class="cvacio">Todavía no hay fixture cargado para esta temporada.<br>'+
@@ -13284,6 +13534,7 @@ async function startCoordApp(){
     }
     el.innerHTML = cuerpo + dlgHtml();
     pintarIconos(el);
+    climaPintar();
     pintarTabs();
   }
 
